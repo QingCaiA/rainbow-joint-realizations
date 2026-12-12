@@ -1,0 +1,11 @@
+K5 x1 {"bipartition":null,"triple_bipartition":[0,0,0,0,0],"legal":[0,0,0,0,0],"layered":{"side":[0,0,1,1,1],"order":[0,1,2,3,4]},"dense_set":[0,1,2,3,4],"covered":false,"conclusion":"undecided"}
+K6 x1 {"bipartition":null,"triple_bipartition":[0,0,0,0,0,0],"legal":[0,0,0,0,0,0],"layered":null,"dense_set":[0,1,2,3,4],"covered":false,"conclusion":"linear"}
+K4 x2 {"bipartition":null,"triple_bipartition":[0,0,0,0],"legal":[0,1,1,1],"layered":null,"dense_set":[0,1,2],"covered":false,"conclusion":"linear"}
+K3 x3 {"bipartition":null,"triple_bipartition":null,"legal":null,"layered":null,"dense_set":[0,1,2],"covered":true,"conclusion":"linear"}
+triple square {"bipartition":[0,1,0,1],"triple_bipartition":[0,1,0,1],"legal":[0,1,0,1],"layered":{"side":[0,1,0,1],"order":[0,1,2,3]},"dense_set":[0,1,2],"covered":true,"conclusion":"order k^(4/3)"}
+mixed square {"bipartition":[0,1,0,1],"triple_bipartition":[0,0,1,1],"legal":[0,1,0,1],"layered":{"side":[0,1,0,1],"order":[0,1,2,3]},"dense_set":[0,1,2,3],"covered":true,"conclusion":"order k^(4/3)"}
+mixed prism {"bipartition":null,"triple_bipartition":[0,0,0,1,1,1],"legal":null,"layered":null,"dense_set":[0,1,2],"covered":true,"conclusion":"linear"}
+one piece {"bipartition":null,"triple_bipartition":[0,1,1],"legal":[0,1,1],"layered":{"side":[0,1,1],"order":[0,1,2]},"dense_set":[0,1,2],"covered":false,"conclusion":"undecided"}
+opposite roles {"bipartition":null,"triple_bipartition":[0,1,1,1,0],"legal":null,"layered":null,"dense_set":[0,1,2],"covered":false,"conclusion":"linear"}
+ordinary triangle {"slots":{"side":[0,1,1],"order":[1,0,2]},"ordered":{"rows":[2],"remainder":[0,1]},"conclusion":"undecided"}
+subdivided triple triangle {"slots":null,"ordered":{"rows":[4,5,7,8,9,10,11],"remainder":[1,2,3,0,6]},"conclusion":"linear"}

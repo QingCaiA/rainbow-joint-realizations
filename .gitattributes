@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Keep the exact audited source bytes across checkouts.
+*.lean -text diff

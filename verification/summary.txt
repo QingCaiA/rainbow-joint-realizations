@@ -1,0 +1,1572 @@
+Excerpt of verification/check.txt, SHA-256 873a2380de2a1b83d69168d2dbce380ff0fc3494cbb605d2c564a6849a438f7f
+Source checks passed for 77 modules and 287 named public theorems and lemmas.
+$ lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Checking git rev-parse HEAD and git status --porcelain --untracked-files=no
+mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+plausible
+77e08eddc486491d7b9e470926b3dbe50319451a
+LeanSearchClient
+25078369972d295301f5a1e53c3e5850cf6d9d4c
+importGraph
+e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+proofwidgets
+c4919189477c3221e6a204008998b0d724f49904
+aesop
+5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Qq
+fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+batteries
+f5d04a9c4973d401c8c92500711518f7c656f034
+Cli
+02dbd02bc00ec4916e99b04b2245b30200e200d0
+LEAN_PATH consists of a fresh build directory and the package build paths.
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Basic.olean Rainbow/Basic.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Counts.olean Rainbow/Counts.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Spines.olean Rainbow/Spines.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Moment.olean Rainbow/Moment.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/SpineDegree.olean Rainbow/SpineDegree.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Tips.olean Rainbow/Tips.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Outside.olean Rainbow/Outside.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Crossing.olean Rainbow/Crossing.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Weighted.olean Rainbow/Weighted.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Allowances.olean Rainbow/Allowances.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Profile.olean Rainbow/Profile.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Estimate.olean Rainbow/Estimate.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Erasure.olean Rainbow/Erasure.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Rich.olean Rainbow/Rich.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Holes.olean Rainbow/Holes.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Shield.olean Rainbow/Shield.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperPlan.olean Rainbow/UpperPlan.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperCuts.olean Rainbow/UpperCuts.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Rectangle.olean Rainbow/Rectangle.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Charges.olean Rainbow/Charges.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Payments.olean Rainbow/Payments.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Paired.olean Rainbow/Paired.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Fence.olean Rainbow/Fence.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Realize.olean Rainbow/Realize.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Template.olean Rainbow/Template.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Transfer.olean Rainbow/Transfer.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Graph.olean Rainbow/Graph.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/AnyBudget.olean Rainbow/AnyBudget.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Simultaneous.olean Rainbow/Simultaneous.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Budget.olean Rainbow/Budget.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/FanBudget.olean Rainbow/FanBudget.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Allocation.olean Rainbow/Allocation.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/PackingLaw.olean Rainbow/PackingLaw.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Subdivide.olean Rainbow/Subdivide.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Forcing.olean Rainbow/Forcing.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Orders.olean Rainbow/Orders.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Unequal.olean Rainbow/Unequal.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/RowShares.olean Rainbow/RowShares.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/PaintRows.olean Rainbow/PaintRows.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Axis.olean Rainbow/Axis.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Incidence.olean Rainbow/Incidence.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/LinearLower.olean Rainbow/LinearLower.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Frame.olean Rainbow/Frame.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Extraction.olean Rainbow/Extraction.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Dichotomy.olean Rainbow/Dichotomy.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Mirror.olean Rainbow/Mirror.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Staircase.olean Rainbow/Staircase.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Slot.olean Rainbow/Slot.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Sync.olean Rainbow/Sync.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Five.olean Rainbow/Five.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/JointRoot.olean Rainbow/JointRoot.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Triple.olean Rainbow/Triple.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Double.olean Rainbow/Double.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Lift.olean Rainbow/Lift.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Three.olean Rainbow/Three.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Model.olean Rainbow/Model.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/ClearDefs.olean Rainbow/ClearDefs.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Saturation.olean Rainbow/Saturation.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Clearing.olean Rainbow/Clearing.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Deficit.olean Rainbow/Deficit.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Unification.olean Rainbow/Unification.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Sharp.olean Rainbow/Sharp.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Petals.olean Rainbow/Petals.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/RoutesTest.olean Rainbow/RoutesTest.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperSplit.olean Rainbow/UpperSplit.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperPotential.olean Rainbow/UpperPotential.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperGrowth.olean Rainbow/UpperGrowth.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Bundle.olean Rainbow/Bundle.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Absorb.olean Rainbow/Absorb.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Rows.olean Rainbow/Rows.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Stack.olean Rainbow/Stack.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Gauge.olean Rainbow/Gauge.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/UpperSizes.olean Rainbow/UpperSizes.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Paint.olean Rainbow/Paint.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Upper.olean Rainbow/Upper.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow/Threshold.olean Rainbow/Threshold.lean
+$ lean -j1 -DwarningAsError=true -o $BUILD/Rainbow.olean Rainbow.lean
+PASS fresh compilation
+$ lean -j1 -DwarningAsError=true Audit.lean
+Rainbow.Cuts.merge_commute {k t : ℕ} {P Q : Rainbow.Cuts.Pool k} :
+  Rainbow.Cuts.mergePool (Rainbow.Cuts.add t P) Q = Rainbow.Cuts.add t (Rainbow.Cuts.mergePool P Q)
+Rainbow.Cuts.with_ready {k C u N : ℕ} {P : Rainbow.Cuts.Pool k} (hp : Rainbow.Cuts.ready P C) (hu : 0 < u)
+  (large : k * u ≤ C) : Rainbow.Cuts.ready (Rainbow.Cuts.mergePool P (Rainbow.packets N u)) (C + N * u)
+Rainbow.Cuts.packet_progress {u k r x X C : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hlog : 128 * ↑u ≤ ↑r * ↑r * Real.log ↑r)
+  (hX : 4 * k * r ≤ X) (hx : 0 < x) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (hs : x < 16 * k ∨ Rainbow.Cuts.edges x ≤ k * Rainbow.Cuts.top k r)
+  (hpot : ↑(Rainbow.Cuts.big k r) * (Real.log ↑X - Real.log ↑x) ≤ 16 * ↑C) : k * u ≤ C
+Rainbow.Cuts.grow_aux {k u D r X x C : ℕ} {Q : Rainbow.Cuts.Pool k} {e : Rainbow.Cuts.Money k} {P : Rainbow.Cuts.Pool k}
+  (hr : 64 ≤ r) (hk : r * r ≤ k) (hl : 128 * ↑u ≤ ↑r * ↑r * Real.log ↑r) (hu : Rainbow.Cuts.Absorbs Q (k * u) D)
+  (hw : k * k ≤ k * u + D) (hX : 4 * k * r ≤ X) (hx : 0 < x) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (hC : k * Rainbow.Cuts.edges r ≤ C) (hp : Rainbow.Cuts.ready P C)
+  (he : ∑ i : Fin k, e i = Rainbow.Cuts.edges x + C + D)
+  (hg : ∀ (i : Fin k), e i < Rainbow.Cuts.top k r ∨ Rainbow.Cuts.big k r ≤ e i)
+  (hpot : ↑(Rainbow.Cuts.big k r) * (Real.log ↑X - Real.log ↑x) ≤ 16 * ↑C) :
+  Rainbow.Cuts.add x (Rainbow.Cuts.mergePool P Q) e
+Rainbow.Cuts.trim_aux {k u D r x : ℕ} {Q : Rainbow.Cuts.Pool k} {e : Rainbow.Cuts.Money k} (hr : 64 ≤ r)
+  (hk : r * r ≤ k) (hl : 128 * ↑u ≤ ↑r * ↑r * Real.log ↑r) (hu : Rainbow.Cuts.Absorbs Q (k * u) D)
+  (hw : k * k ≤ k * u + D) (hn : D ≤ k * r * (k * r)) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (he : ∑ i : Fin k, e i = Rainbow.Cuts.edges x + k * Rainbow.Cuts.edges r + D)
+  (hm : 17 * (k * r) * (k * r) ≤ Rainbow.Cuts.mass r e) :
+  Rainbow.Cuts.add x (Rainbow.Cuts.mergePool (Rainbow.Cuts.many k r Rainbow.Cuts.emptyPool) Q) e
+Rainbow.Cuts.reserve_aux {k u D r : ℕ} {Q : Rainbow.Cuts.Pool k} (hr : 64 ≤ r) (hk : r * r ≤ k)
+  (hl : 128 * ↑u ≤ ↑r * ↑r * Real.log ↑r) (hu : Rainbow.Cuts.Absorbs Q (k * u) D) (hw : k * k ≤ k * u + D)
+  (hn : D ≤ k * r * (k * r)) (m p : ℕ) (hmp : m + p = k) :
+  Rainbow.Cuts.ready
+    (Rainbow.Cuts.add ((7 * k + m) * r) (Rainbow.Cuts.mergePool (Rainbow.Cuts.many p r Rainbow.Cuts.emptyPool) Q))
+    (Rainbow.Cuts.edges ((7 * k + m) * r) + p * Rainbow.Cuts.edges r + D)
+Rainbow.Routes.exact_host {k t h K : ℕ} [LinearOrder (Rainbow.Book.Points t K)] [LinearOrder (Rainbow.Book.Columns t h)]
+  (hk : 1 ≤ k) (big : 64 * k ≤ K) (hh : h ≤ K) (ht : 1 ≤ t) (htk : t * h = K) (ht2 : h = t * t)
+  {w : Rainbow.Cuts.Money k} (hw : ∑ i : Fin k, w i = Rainbow.Cuts.edges (t * K + 2 * K)) :
+  ∃ (c :
+    Rainbow.Book.Points t K ⊕ Rainbow.Book.Columns t h → Rainbow.Book.Points t K ⊕ Rainbow.Book.Columns t h → Fin k),
+    (∀ (x y : Rainbow.Book.Points t K ⊕ Rainbow.Book.Columns t h), c x y = c y x) ∧
+      (∀ (j : Fin k), Rainbow.mass c Finset.univ {j} = 2 * w j) ∧ Rainbow.Routes.Fence c Finset.univ
+Rainbow.Routes.rename.{u_1, u_4} {k : ℕ} {X : Type u_1} {V : Type u_4} [DecidableEq V] {S : Finset V}
+  {w : Rainbow.Cuts.Money k} [Fintype X] [DecidableEq X] (hk : 1 ≤ k) (card : S.card = Fintype.card X)
+  (ok : Rainbow.Routes.Ready Finset.univ w) : Rainbow.Routes.Ready S w
+Rainbow.Routes.base_host.{u_4} {k t : ℕ} {V : Type u_4} [DecidableEq V] {S : Finset V} {w : Rainbow.Cuts.Money k}
+  (hk : 1 ≤ k) (ht : 1 ≤ t) (big : 64 * k ≤ t ^ 3) (size : S.card = t * t ^ 3 + 2 * t ^ 3)
+  (sum : ∑ i : Fin k, w i = Rainbow.Cuts.edges S.card) : Rainbow.Routes.Ready S w
+Rainbow.Routes.grow.{u_5} {k n : ℕ} {V : Type u_5} [DecidableEq V] {S : Finset V} {w : Rainbow.Cuts.Money k} {x : V}
+  (hx : x ∈ S) (sn : (S.erase x).card = n) {i : Fin k} (hi : n ≤ w i)
+  (old : Rainbow.Routes.Ready (S.erase x) (Rainbow.Cuts.spend w i n)) : Rainbow.Routes.Ready S w
+Rainbow.Routes.every_order.{u_5} {k n t : ℕ} {V : Type u_5} [DecidableEq V] {S : Finset V} {w : Rainbow.Cuts.Money k}
+  (hk : 1 ≤ k) (ht : 1 ≤ t) (big : 64 * k ≤ t ^ 3) (size : t * t ^ 3 + 2 * t ^ 3 ≤ n) (sn : S.card = n)
+  (ws : ∑ i : Fin k, w i = Rainbow.Cuts.edges n) : Rainbow.Routes.Ready S w
+Rainbow.Routes.parameters (k : ℕ) (hk : 1 ≤ k) :
+  ∃ (t : ℕ), 1 ≤ t ∧ 64 * k ≤ t ^ 3 ∧ ↑(t * t ^ 3 + 2 * t ^ 3) ≤ 12288 * Rainbow.cubeScale k
+Rainbow.Routes.universal_fence {k n : ℕ} {w : Fin k → ℕ} (hk : 1 ≤ k) (hn : 12288 * Rainbow.cubeScale k ≤ ↑n)
+  (hw : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c ∧ Rainbow.Routes.Fence c Finset.univ
+Rainbow.Routes.allowance_count.{u_1} {V : Type u_1} [DecidableEq V] {S T : Finset V} {b q a h : ℕ} {R : V → V → Prop}
+  {d : V → ℕ} (ctrl : Rainbow.Routes.Control R S q b h d) (budget : ∑ x ∈ S, d x ≤ b ^ 2) (sub : T ⊆ S) (pos : 0 < b)
+  (ab : b ≤ a) (hi : T.card ≤ 2 * Rainbow.Routes.width q * a) :
+  (Rainbow.Book.count S fun (x : V) => a < Rainbow.Book.count T (R x)) ≤ h + b
+Rainbow.Routes.credit_step.{u_1} {V : Type u_1} [DecidableEq V] {a : ℕ} (S : Finset V) (q : ℕ) (d : V → ℕ) {u v w : ℕ}
+  (parts : v + w = u) (hi : u ≤ 2 * Rainbow.Routes.width q * a) :
+  (Rainbow.Routes.credit S q d v + ∑ x ∈ S, if a < d x then w else 0) ≤ Rainbow.Routes.credit S q d u
+Rainbow.Routes.band.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q a h : ℕ} {R : V → V → Prop} {d : V → ℕ} [Fintype C] (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Routes.Outside c S q R) (ctrl : Rainbow.Routes.Control R S q b h d) (ab : b ≤ a) :
+  (Rainbow.Book.count S fun (x : V) => d x ≤ a ∧ 2 * Rainbow.Routes.width q * a < (Rainbow.nbr c S B x).card) ≤ 2 * h
+Rainbow.Routes.trimmed_sum.{u_3} {I : Type u_3} (S : Finset I) (f d : I → ℕ) (M b h u : ℕ)
+  (tails : ∀ a ≥ b, (Rainbow.Book.count S fun (x : I) => d x ≤ a ∧ M * a < f x) ≤ h) :
+  ∑ x ∈ S, (min (M * u) (f x) - 2 * M * (b + d x)) ≤ 2 * M * h * u
+Rainbow.Routes.terminal.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B : Finset C} {b A q h : ℕ} {R : V → V → Prop} {d : V → ℕ} [Fintype C] (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Routes.Outside c S q R) (ctrl : Rainbow.Routes.Control R S q b h d) (sub : T ⊆ S) :
+  ∑ x ∈ T, (Rainbow.nbr c S B x).card ≤
+    4 * Rainbow.Routes.width q * (T.card * b + ∑ x ∈ S, d x) + 8 * Rainbow.Routes.width q * h * S.card
+Rainbow.any_budget {k n : ℕ} (hk : 1 ≤ k) (w : Fin k → ℕ) (ws : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    (∀ (x y : Fin n), c x y = c y x) ∧ ∀ (i : Fin k), Rainbow.mass c Finset.univ {i} = 2 * w i
+Rainbow.Barrier.axis_allocation {k b : ℕ} (hk : 1 ≤ k) (hb : 2 * k ≤ b) (w : Rainbow.Cuts.Money k)
+  (hw : ∑ i : Fin k, w i = Rainbow.Cuts.edges (b + 2 * k)) :
+  ∃ (p : Fin b → Fin k) (d : Fin (2 * k) → Fin k) (q : Fin (2 * k) → Fin k) (g : Fin b → Fin (2 * k) → Fin k),
+    (∀ (x : Fin b) (y : Fin (2 * k)), g x y = p x ∨ g x y = d y) ∧
+      ∀ (j : Fin k), Rainbow.mass (Rainbow.Book.paint p (fun (y : Fin (2 * k)) => y) q g) Finset.univ {j} = 2 * w j
+Rainbow.Barrier.axis {k n : ℕ} (hk : 1 ≤ k) (hn : 4 * k ≤ n) (w : Rainbow.Cuts.Money k)
+  (hw : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Tiers.Exact w c ∧
+      ∃ (s : Fin n → Bool) (p : Fin n → Fin k) (q : Fin n → Fin k) (r : Fin n → ℕ), Rainbow.Barrier.Axis c s p q r
+Rainbow.scale_large : Filter.Tendsto Rainbow.scale Filter.atTop Filter.atTop
+Rainbow.budget_of_divisors (R T U P D : ℕ) (hP : 1 ≤ P) (hD : 1 ≤ D) (hR : 18 * R ≤ P)
+  (hT : 24 * P * (3 * T + 1) ≤ D ^ 2) : ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.Budget R T U k ⌊Rainbow.scale k / ↑D⌋₊
+Rainbow.eventual_budget (R T U : ℕ) :
+  ∃ (D : ℕ), 0 < D ∧ ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.Budget R T U k ⌊Rainbow.scale k / ↑D⌋₊
+Rainbow.square_budget : ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.Budget 5000 12 0 k ⌊Rainbow.scale k / 10000⌋₊
+Rainbow.strong_budget (R T U P D : ℕ) (hP : 1 ≤ P) (hD : 1 ≤ D) (hR : 18 * R ≤ P) (hT : 24 * P * (3 * T + 1) ≤ D ^ 2) :
+  ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.StrongBudget R T U k ⌊Rainbow.scale k / ↑D⌋₊
+Rainbow.Book.mass_eq.{u_4} {k : ℕ} {V : Type u_4} [Fintype V] [DecidableEq V] (c : V → V → Fin k) (j : Fin k) :
+  Rainbow.mass c Finset.univ {j} = ∑ x : V, ∑ y : V, Rainbow.Book.hits j c x y
+Rainbow.Book.twice_forward.{u_1} {X : Type u_1} [Fintype X] [LinearOrder X] (f : X → X → ℕ)
+  (sym : ∀ (x y : X), f x y = f y x) :
+  (∑ x : X, ∑ y : X, if x ≠ y then f x y else 0) = 2 * ∑ x : X, ∑ y : X, if x < y then f x y else 0
+Rainbow.Book.internal.{u_1, u_3} {k : ℕ} {X : Type u_1} {I : Type u_3} [Fintype X] [LinearOrder X] [Fintype I]
+  [LinearOrder I] (g : X → I) (p : I → Fin k) (j : Fin k) :
+  ∑ x : X, ∑ y : X, Rainbow.Book.hits j (fun (a b : X) => p (min (g a) (g b))) x y =
+    2 * Rainbow.Book.bill Finset.univ (Rainbow.Book.price g) p j
+Rainbow.Book.total_price.{u_1, u_3} {X : Type u_1} {I : Type u_3} [Fintype X] [LinearOrder X] [Fintype I]
+  [LinearOrder I] (g : X → I) : ∑ i : I, Rainbow.Book.price g i = Rainbow.Cuts.edges (Fintype.card X)
+Rainbow.Book.price_cap.{u_1, u_3} {X : Type u_1} {I : Type u_3} [Fintype X] [LinearOrder X] [Fintype I] [LinearOrder I]
+  (g : X → I) (i : I) : Rainbow.Book.price g i ≤ 2 * {x : X | g x = i}.card * Fintype.card X
+Rainbow.Book.star_price.{u_1} {X : Type u_1} [Fintype X] [LinearOrder X] (x : X) :
+  Rainbow.Book.price (fun (x : X) => x) x = {y : X | x < y}.card
+Rainbow.Defect.clearing_dominates.{u_1} {W : Type u_1} [DecidableEq W] {S : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (tf : Rainbow.Defect.TriangleFree G S)
+  (size : 4 ≤ S.card) (dense : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 8) (p : Rainbow.Cone.Pattern S G r M) :
+  ∃ a ∈ S, ∃ b ∈ S, G a b ∧ Rainbow.Defect.ThinRest G S a b ∧ ∀ v ∈ S, v ≠ a → v ≠ b → G v a ∨ G v b
+Rainbow.Defect.clearing.{u_1} {W : Type u_1} [DecidableEq W] {S : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (tf : Rainbow.Defect.TriangleFree G S)
+  (size : 4 ≤ S.card) (dense : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 8) (p : Rainbow.Cone.Pattern S G r M) :
+  ∃ a ∈ S, ∃ b ∈ S, G a b ∧ Rainbow.Defect.ThinRest G S a b
+Rainbow.mem_pairs.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {x y : V} : (x, y) ∈ Rainbow.pairs c S B ↔ x ∈ S ∧ y ∈ S ∧ x ≠ y ∧ c x y ∈ B
+Rainbow.mem_nbr.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {S : Finset V}
+  {B : Finset C} {x y : V} : y ∈ Rainbow.nbr c S B x ↔ y ∈ S ∧ x ≠ y ∧ c x y ∈ B
+Rainbow.mass_mono.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B F : Finset C} (hT : T ⊆ S) (hF : F ⊆ B) : Rainbow.mass c T F ≤ Rainbow.mass c S B
+Rainbow.Caps.sub.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B F : Finset C} {b A : ℕ} (H : Rainbow.Caps c S B b A) (hT : T ⊆ S) (hF : F ⊆ B) :
+  Rainbow.Caps c T F b A
+Rainbow.mass_sum.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V)
+  (B : Finset C) : Rainbow.mass c S B = ∑ i ∈ B, Rainbow.mass c S {i}
+Rainbow.mass_le.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C) (S : Finset V)
+  (B : Finset C) : Rainbow.mass c S B ≤ S.card ^ 2
+Rainbow.mass_bound.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C)
+  (S : Finset V) (B : Finset C) (d : ℕ) (H : ∀ i ∈ B, Rainbow.mass c S {i} ≤ 2 * d) :
+  Rainbow.mass c S B ≤ B.card * (2 * d)
+Rainbow.mass_rows.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C)
+  (S : Finset V) (B : Finset C) : Rainbow.mass c S B = ∑ x ∈ S, (Rainbow.nbr c S B x).card
+Rainbow.across.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S X Y : Finset V} (hs : ∀ (x y : V), c x y = c y x) (hX : X ⊆ S) (hY : Y ⊆ S) (hd : Disjoint X Y) (B : Finset C) :
+  2 * ∑ x ∈ X, (Rainbow.nbr c Y B x).card ≤ Rainbow.mass c S B
+Rainbow.degree_bound.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {b : ℕ} (hs : ∀ (x y : V), c x y = c y x) {x : V} (hx : x ∈ S) {i : C}
+  (hi : Rainbow.mass c S {i} ≤ 2 * b) : (Rainbow.nbr c S {i} x).card ≤ b
+Rainbow.mass_drop.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} (hs : ∀ (x y : V), c x y = c y x) (B : Finset C) (hT : T ⊆ S) :
+  Rainbow.mass c S B ≤ Rainbow.mass c T B + 2 * ∑ x ∈ S \ T, (Rainbow.nbr c S B x).card
+Rainbow.remove_loss.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A : ℕ} (H : Rainbow.Caps c S B b A) (T : Finset V) (ht : T ⊆ S) (D : Finset V)
+  (F : Finset C) : Rainbow.mass c T B ≤ Rainbow.mass c (T \ D) (B \ F) + 2 * D.card * S.card + 2 * F.card * b
+Rainbow.Routes.missed.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S X Y : Finset V} {B : Finset C} {b A q : ℕ} {x : V} {R : V → V → Prop} (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Routes.Outside c S q R) (hx : x ∈ S) (xs : X ⊆ S) (ys : Y ⊆ Rainbow.nbr c S B x) (ok : ∀ v ∈ X, ¬R x v) :
+  (∑ v ∈ X, Rainbow.Book.count Y fun (z : V) => ¬(v ≠ z ∧ c v z ∈ P.L x v)) ≤ X.card * (1 + q * b) + Y.card * b
+Rainbow.Routes.crossing.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S X Y : Finset V} {B : Finset C} {b A q : ℕ} {x y : V} {R : V → V → Prop} [Fintype C] (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Routes.Outside c S q R) (hx : x ∈ S) (hy : y ∈ S) (nx : X ⊆ Rainbow.nbr c S B x)
+  (ny : Y ⊆ Rainbow.nbr c S B y) (gx : ∀ v ∈ X, ¬R y v) (gy : ∀ z ∈ Y, ¬R x z) :
+  X.card * Y.card ≤ (X.card + Y.card) * (1 + (7 * q + 1) * b)
+Rainbow.Routes.alternative.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q : ℕ} {x y : V} {R : V → V → Prop} [Fintype C] (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Routes.Outside c S q R) (hx : x ∈ S) (hy : y ∈ S) :
+  (Rainbow.nbr c S B x \ Rainbow.Book.sel S (R y)).card ≤ Rainbow.Routes.width q * b ∨
+    (Rainbow.nbr c S B y \ Rainbow.Book.sel S (R x)).card ≤ Rainbow.Routes.width q * b
+Rainbow.Defect.nested_cuts.{u_1} {W : Type u_1} {X : Finset W} {G M : W → W → Prop} {r : W → ℕ} [DecidableEq W]
+  [DecidableRel G] (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) (p : Rainbow.Cone.Pattern X G r M) :
+  Rainbow.Defect.NestedCuts G X
+Rainbow.Defect.deficit_budget.{u_1} {W : Type u_1} {X S : Finset W} {G : W → W → Prop} [DecidableEq W] [DecidableRel G]
+  (nest : Rainbow.Defect.NestedCuts G X) (sub : S ⊆ X) (size : 2 ≤ S.card) {d : ℕ}
+  (density : 4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6 + 2 * d) :
+  ∃ Z ⊆ S,
+    Rainbow.Defect.Leaves G Z ∧
+      Rainbow.Defect.Leaves G (S \ Z) ∧
+        Z.card ≤ d + 1 ∧
+          (Rainbow.Defect.charged G S Z).card ≤ d + 2 ∧
+            (2 * S.card ≤ Rainbow.Graph.twiceEdges G S → (Rainbow.Defect.charged G S Z).card ≤ d + 1)
+Rainbow.Defect.uniform_account.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} {r : W → ℕ} [DecidableEq W]
+  [DecidableRel G] {P : W → Prop} (p : Rainbow.Cone.Pattern X G r fun (x z : W) => P z)
+  (sym : ∀ (i j : W), G i j → G j i) (loop : ∀ (i : W), ¬G i i) :
+  ∃ A ⊆ X,
+    ∀ S ⊆ X,
+      2 ≤ S.card →
+        ¬Rainbow.Defect.Leaves G S →
+          Rainbow.Defect.Account G S A ∧
+            Rainbow.Graph.twiceEdges G S + 2 * (Rainbow.Defect.charged G S A).card + 4 ≤ 4 * S.card
+Rainbow.Barrier.heavy_dense.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} {i : E}
+  (h : Rainbow.Barrier.Heavy a b i) : Rainbow.Barrier.Dense a b
+Rainbow.Barrier.heavy_obstruction.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W}
+  (ne : ∀ (i : E), a i ≠ b i) (bad : ¬Rainbow.Barrier.HeavyBip a b) :
+  Rainbow.Barrier.Linear Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Barrier.bipartite_branch.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W}
+  (bi : Rainbow.Barrier.Bip a b) (mass : Rainbow.Barrier.Dense a b) : Rainbow.Routes.Middle (Rainbow.Routes.Adj a b)
+Rainbow.Barrier.disjoint_orders.{u_3} {A : Type u_3} [Fintype A] {G : A → A → Prop}
+  (lo : Rainbow.Barrier.Linear Finset.univ G) (hi : Rainbow.Routes.Middle G) : False
+Rainbow.Barrier.dichotomy.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W} [Nonempty E]
+  (ne : ∀ (i : E), a i ≠ b i) (thick : ∀ (i : E), Rainbow.Barrier.Heavy a b i) :
+  (Rainbow.Barrier.Linear Finset.univ (Rainbow.Routes.Adj a b) ↔ ¬Rainbow.Barrier.Bip a b) ∧
+    (Rainbow.Routes.Middle (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b)
+Rainbow.Joint.local_iff_layered.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E] :
+  Rainbow.Joint.Local Finset.univ (Rainbow.Routes.Adj a b) ↔ Rainbow.Joint.Layered a b
+Rainbow.Joint.layered_obstruction.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (bad : ¬Rainbow.Joint.Layered a b) : Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Joint.layered_colourable.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W]
+  (h : Rainbow.Joint.Layered a b) {m p q : ℕ} (left : 1 < p * m) (right : 2 < q * m) :
+  Rainbow.Joint.ColourableAt a b m (p + q)
+Rainbow.Joint.chromatic_test.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (h : Rainbow.Joint.Local Finset.univ (Rainbow.Routes.Adj a b)) :
+  Rainbow.Joint.ColourableAt a b 1 5 ∧ Rainbow.Joint.ColourableAt a b 2 3 ∧ Rainbow.Joint.ColourableAt a b 3 2
+Rainbow.Joint.chromatic_obstruction.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (bad :
+    ¬Rainbow.Joint.ColourableAt a b 1 5 ∨ ¬Rainbow.Joint.ColourableAt a b 2 3 ∨ ¬Rainbow.Joint.ColourableAt a b 3 2) :
+  Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Joint.six_clique.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E] {T : Finset W}
+  (big : 6 ≤ T.card) (full : ∀ x ∈ T, ∀ y ∈ T, x ≠ y → ∃ (i : E), Rainbow.Joint.Parallel a b i x y) :
+  Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Joint.double_clique.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  {T : Finset W} (big : 4 ≤ T.card) (full : ∀ x ∈ T, ∀ y ∈ T, x ≠ y → Rainbow.Joint.Multiplicity a b 2 x y) :
+  Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Routes.narrow_of_failure.{u_1} {V : Type u_1} [DecidableEq V] {S : Finset V} {t p : ℕ} {R : V → V → Prop}
+  (diag : ∀ (x : V), ¬R x x) (no : ¬Rainbow.Routes.Block R S p t) : Rainbow.Routes.Narrow R S S p t
+Rainbow.Routes.control_after.{u_1} {V : Type u_1} [DecidableEq V] {S : Finset V} {b q t p : ℕ} {R D : V → V → Prop}
+  (bad : Rainbow.Routes.Narrow (fun (x y : V) => R x y ∧ ¬D x y) S S p t) (big : 4 * p ≤ b) (pos : 0 < b) :
+  Rainbow.Routes.Control R S q b (Rainbow.Routes.price q p t) fun (x : V) => 2 * Rainbow.Book.count S (D x)
+Rainbow.Routes.force_block.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q t p : ℕ} {R D : V → V → Prop} [Fintype C] (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Routes.Outside c S q R) (diag : ∀ (x : V), ¬R x x) (cap : S.card ≤ A) (size : A * S.card ≤ b ^ 3)
+  (room : S.card ^ 3 ≤ b ^ 4) (big : 4 * p ≤ b) (few : Rainbow.Routes.price q p t ≤ b)
+  (fit : Rainbow.Routes.price q p t * S.card ≤ b ^ 2) (excess : Rainbow.Routes.factor q * b ^ 2 < Rainbow.mass c S B)
+  (loss : 2 * Rainbow.Routes.volume S D ≤ b ^ 2) : Rainbow.Routes.Block (fun (x y : V) => R x y ∧ ¬D x y) S p t
+Rainbow.Routes.profile_bound.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q t : ℕ} [Fintype C] (H : Rainbow.Caps c S B b A) {E : V → V → Prop}
+  (P : Rainbow.Routes.Outside c S q E) (diag : ∀ (x : V), ¬E x x) {d : V → ℕ}
+  (thin : Rainbow.Routes.Control E S q b t d) (budget : ∑ x ∈ S, d x ≤ b ^ 2) (big : t ≤ b) (cap : S.card ≤ A)
+  (size : A * S.card ≤ b ^ 3) (room : S.card ^ 3 ≤ b ^ 4) :
+  Rainbow.mass c S B ≤
+    24 * (Rainbow.Routes.width q * q) * b ^ 2 +
+      2 *
+        (4 * Rainbow.Routes.width q * (Rainbow.Routes.width q * b ^ 2 + ∑ x ∈ S, d x) +
+            8 * Rainbow.Routes.width q * t * S.card +
+          (Rainbow.Routes.rate q * b ^ 2 + (t * S.card + 2 * Rainbow.Routes.width q * ∑ x ∈ S, d x)))
+Rainbow.Routes.bounded_mass.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q t : ℕ} [Fintype C] (H : Rainbow.Caps c S B b A) {E : V → V → Prop}
+  (P : Rainbow.Routes.Outside c S q E) (diag : ∀ (x : V), ¬E x x) {d : V → ℕ}
+  (thin : Rainbow.Routes.Control E S q b t d) (budget : ∑ x ∈ S, d x ≤ b ^ 2) (big : t ≤ b) (price : t * S.card ≤ b ^ 2)
+  (cap : S.card ≤ A) (size : A * S.card ≤ b ^ 3) (room : S.card ^ 3 ≤ b ^ 4) :
+  Rainbow.mass c S B ≤ Rainbow.Routes.factor q * b ^ 2
+Rainbow.Barrier.pull.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} {G : W → W → Prop} {X : Finset W}
+  {c : V → V → C} {s : V → Bool} {p q : V → C} {r : V → ℕ} [DecidableEq W] [DecidableEq C]
+  (h : Rainbow.Barrier.Axis c s p q r) (cp : Rainbow.Tiers.Copy c X G) : ∃ (e : W → Bool), Rainbow.Barrier.Budget X G e
+Rainbow.Barrier.collapse.{u_1} {W : Type u_1} {G : W → W → Prop} {X : Finset W} [DecidableEq W]
+  (h : Rainbow.Barrier.Compatible X G) : Rainbow.Tiers.Split 7 X G
+Rainbow.Barrier.necessary.{u_1} {W : Type u_1} {G : W → W → Prop} {X : Finset W} [DecidableEq W] {k : ℕ}
+  (sym : ∀ (x y : W), G x y → G y x) (hk : 1 ≤ k) (fails : ¬Rainbow.Graph.Universal X G k (4 * k)) :
+  Rainbow.Barrier.Compatible X G
+Rainbow.Barrier.universal.{u_1} {W : Type u_1} {G : W → W → Prop} {X : Finset W} [DecidableEq W]
+  (sym : ∀ (x y : W), G x y → G y x) (bad : ¬Rainbow.Barrier.Compatible X G) {k : ℕ} (hk : 1 ≤ k) :
+  Rainbow.Graph.Universal X G k (4 * k)
+Rainbow.Barrier.exact_linear.{u_1} {W : Type u_1} {G : W → W → Prop} {X : Finset W} [DecidableEq W]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (bad : ¬Rainbow.Barrier.Compatible X G) :
+  Rainbow.Barrier.Linear X G
+Rainbow.Barrier.cutoff.{u_1} {W : Type u_1} {G : W → W → Prop} {X : Finset W} [DecidableEq W] {p : ℕ}
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (hp : 7 ≤ p) (no : ¬Rainbow.Tiers.Split p X G) :
+  Rainbow.Barrier.Linear X G
+Rainbow.cubeScale_pow (k : ℕ) : Rainbow.cubeScale k ^ 3 = ↑k ^ 4
+Rainbow.scale_budget (r R : ℕ) (hp : 1 ≤ R) :
+  let L := (16 * R) ^ 2;
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    let n := ⌊Rainbow.cubeScale k / ↑L⌋₊;
+    1 ≤ n ∧
+      ∃ (b : ℕ) (A : ℕ) (w : Fin k → ℕ) (B : Finset (Fin k)),
+        ∑ i : Fin k, w i = n.choose 2 ∧
+          1 ≤ b ∧
+            A ≤ b ^ 2 ∧
+              (∀ (i : Fin k), w i ≤ A) ∧
+                (∀ i ∈ B, w i ≤ b) ∧
+                  A * n ≤ b ^ 3 ∧
+                    n ≤ A ∧ n ^ 3 ≤ b ^ 4 ∧ r ≤ b ∧ k ≤ 8 * R * b ∧ A = n ^ 2 / k + 1 ∧ R * b ^ 2 < ∑ i ∈ B, w i
+Rainbow.Routes.indexed_paint.{u_2, u_3, u_4, u_5} {C : Type u_2} {X : Type u_3} {Y : Type u_4} {I : Type u_5}
+  [LinearOrder I] [Fintype X] [Fintype Y] [LinearOrder X] {p : X → C} {d : Y → C} {u : X → I} {v : Y → I}
+  {f : X → Y → C} (h : Rainbow.Book.Format u v p d f) (q : I → C) (ρ : I → ℕ) (g : ℕ → C)
+  (read : ∀ (i j : I), g (min (ρ i) (ρ j)) = q (min i j)) :
+  Rainbow.Routes.Fence (Rainbow.Book.paint p v q f) Finset.univ
+Rainbow.Routes.fenced_paint.{u_2, u_3, u_4} {C : Type u_2} {X : Type u_3} {Y : Type u_4} {t : ℕ} [Fintype X] [Fintype Y]
+  [LinearOrder X] {p : X → C} {d : Y → C} {u : X → Fin t} {v : Y → Fin t} {f : X → Y → C}
+  (h : Rainbow.Book.Format u v p d f) (q : Fin t → C) (defaultC : C) :
+  Rainbow.Routes.Fence (Rainbow.Book.paint p v q f) Finset.univ
+Rainbow.Joint.peel.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop}
+  (cap : Rainbow.Joint.Local X G) :
+  ∃ (s : W → Bool),
+    ∀ L ⊆ X,
+      ∀ R ⊆ X,
+        Rainbow.Barrier.BinaryRows G L R →
+          ∀ (i : Bool),
+            ∀ T ⊆ {x ∈ R | s x = i}, T.Nonempty → ∃ x ∈ T, Rainbow.Barrier.degree G L T x < if i = true then 3 else 2
+Rainbow.Joint.five_rows.{u_1} {W : Type u_1} [DecidableEq W] {X L R : Finset W} {G : W → W → Prop}
+  (cap : Rainbow.Joint.Local X G) (lx : L ⊆ X) (rx : R ⊆ X) (two : Rainbow.Barrier.BinaryRows G L R) :
+  ∃ (f : W → ℕ), (Finset.image f R).card ≤ 5 ∧ ∀ x ∈ R, ∀ y ∈ R, Rainbow.Barrier.Conflict G L x y → f x ≠ f y
+Rainbow.Joint.five_split.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop}
+  (h : Rainbow.Graph.Split X G) (cap : Rainbow.Joint.Local X G) : Rainbow.Tiers.Split 5 X G
+Rainbow.Joint.five.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop}
+  (h : Rainbow.Graph.OrderedSplit X G) (cap : Rainbow.Joint.Local X G) : Rainbow.Tiers.Split 5 X G
+Rainbow.Routes.divisor_pos (q : ℕ) : 0 < Rainbow.Routes.divisor q
+Rainbow.Routes.simultaneous_budget (q r : ℕ) :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    let n := ⌊Rainbow.cubeScale k / ↑(Rainbow.Routes.divisor q)⌋₊;
+    ∃ (b : ℕ) (w : Fin k → ℕ),
+      1 ≤ n ∧
+        1 ≤ b ∧
+          r ≤ b ∧
+            k ≤ 8 * Rainbow.Routes.ratio q * b ∧
+              n ^ 3 ≤ b ^ 4 ∧
+                ∑ i : Fin k, w i = n.choose 2 ∧
+                  (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+                    ∀ (c : Fin n → Fin n → Fin k),
+                      Rainbow.Matches w c →
+                        ∀ (p t : ℕ),
+                          4 * p ≤ b →
+                            Rainbow.Routes.price (q + 1) p t ≤ b →
+                              Rainbow.Routes.price (q + 1) p t * n ≤ b ^ 2 →
+                                Rainbow.Routes.Robust c Finset.univ q p t b (n ^ 2 / k + 1)
+Rainbow.Routes.cube_fit {n b z : ℕ} (price_ok : z ^ 3 ≤ b ^ 2) (room : n ^ 3 ≤ b ^ 4) : z * n ≤ b ^ 2
+Rainbow.Routes.robust_budget (q p t : ℕ) :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    let n := ⌊Rainbow.cubeScale k / ↑(Rainbow.Routes.divisor q)⌋₊;
+    ∃ (b : ℕ) (w : Fin k → ℕ),
+      1 ≤ n ∧
+        1 ≤ b ∧
+          k ≤ 8 * Rainbow.Routes.ratio q * b ∧
+            ∑ i : Fin k, w i = n.choose 2 ∧
+              (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+                ∀ (c : Fin n → Fin n → Fin k),
+                  Rainbow.Matches w c → Rainbow.Routes.Robust c Finset.univ q p t b (n ^ 2 / k + 1)
+Rainbow.Graph.OrderedSplit.split.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W}
+  (p : Rainbow.Graph.OrderedSplit X G) : Rainbow.Graph.Split X G
+Rainbow.Graph.ordered_of_copy.{u_1} {W : Type u_1} [DecidableEq W] {G : W → W → Prop} {X : Finset W} {k b : ℕ}
+  {p s : Fin k → Fin k} {q : Fin b → Fin k} {f : Fin k → Fin b → Fin k}
+  (cols : ∀ (x : Fin k) (y : Fin b), f x y = p x ∨ f x y = s x) (sym : ∀ (x y : W), G x y → G y x)
+  (cp : Rainbow.Graph.Copy (Rainbow.Book.paint p (fun (y : Fin b) => y) q f) X G) : Rainbow.Graph.OrderedSplit X G
+Rainbow.Graph.simultaneous_ordered.{u_2} {k n : ℕ} (hk : 1 ≤ k) (hn : 2 * k ≤ n + 1) (hn' : 2 ≤ n) (w : Fin k → ℕ)
+  (sum : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Tiers.Exact w c ∧
+      ∀ (U : Type u_2) [inst : DecidableEq U] (Y : Finset U) (H : U → U → Prop),
+        (∀ (x y : U), H x y → H y x) → Rainbow.Graph.Copy c Y H → Rainbow.Graph.OrderedSplit Y H
+Rainbow.Tiers.regular (p : ℕ) : ∀ᶠ (k : ℕ) in Filter.atTop, Rainbow.Tiers.Regular p k
+Rainbow.Tiers.Regular.log_bound {p k : ℕ} (h : Rainbow.Tiers.Regular p k) :
+  Real.log ↑k ≤ ↑(p + 3) * Real.log (Rainbow.Tiers.gauge p k)
+Rainbow.Routes.survives.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C} {q : ℕ}
+  {x y : V} {Z : V → V → Prop} (rich : Rainbow.Routes.Rich (Rainbow.Routes.masked c Z) (q + 1) x y) :
+  Rainbow.Routes.Available c Z q x y
+Rainbow.Routes.masked_caps.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A : ℕ} {Z : V → V → Prop} (H : Rainbow.Caps c S B b A)
+  (sym : ∀ (x y : V), Z x y ↔ Z y x) (cut : Rainbow.Routes.volume S Z ≤ 2 * A) :
+  Rainbow.Caps (Rainbow.Routes.masked c Z) S (Finset.image some B) b A
+Rainbow.Routes.masked_loss.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] (c : V → V → C)
+  (Z : V → V → Prop) (S : Finset V) (B : Finset C) :
+  Rainbow.mass c S B ≤ Rainbow.mass (Rainbow.Routes.masked c Z) S (Finset.image some B) + Rainbow.Routes.volume S Z
+Rainbow.Routes.resilient.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q t p : ℕ} [Fintype C] (H : Rainbow.Caps c S B b A) (cap : S.card ≤ A)
+  (size : A * S.card ≤ b ^ 3) (room : S.card ^ 3 ≤ b ^ 4) (big : 4 * p ≤ b) (few : Rainbow.Routes.price (q + 1) p t ≤ b)
+  (fit : Rainbow.Routes.price (q + 1) p t * S.card ≤ b ^ 2)
+  (excess : Rainbow.Routes.factor (q + 1) * b ^ 2 + 2 * A < Rainbow.mass c S B) : Rainbow.Routes.Robust c S q p t b A
+Rainbow.Barrier.count.{u_1} {W : Type u_1} [DecidableEq W] {R L T : Finset W} {G : W → W → Prop}
+  (two : Rainbow.Barrier.BinaryRows G L R) (tr : T ⊆ R) :
+  ∑ x ∈ T, Rainbow.Barrier.degree G L T x ≤ 2 * (Finset.filter (Rainbow.Barrier.Fork G T) L).card
+Rainbow.Barrier.paint_conflict.{u_1} {W : Type u_1} [DecidableEq W] {L T : Finset W} {G : W → W → Prop} {d : ℕ}
+  (small : ∀ S ⊆ T, S.Nonempty → ∃ x ∈ S, Rainbow.Barrier.degree G L S x < d) :
+  ∃ (f : W → ℕ), (∀ x ∈ T, f x < d) ∧ ∀ x ∈ T, ∀ y ∈ T, Rainbow.Barrier.Conflict G L x y → f x ≠ f y
+Rainbow.Barrier.seven.{u_1} {W : Type u_1} [DecidableEq W] {X R L : Finset W} {G : W → W → Prop} {s : W → Bool}
+  (h : Rainbow.Barrier.Budget X G s) (rx : R ⊆ X) (lx : L ⊆ X \ R) (two : Rainbow.Barrier.BinaryRows G L R) :
+  ∃ (f : W → ℕ), (Finset.image f R).card ≤ 7 ∧ ∀ x ∈ R, ∀ y ∈ R, Rainbow.Barrier.Conflict G L x y → f x ≠ f y
+Rainbow.Joint.local_of_slot.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop} {s : W → Bool}
+  {r : W → ℕ} (sym : ∀ (x y : W), G x y → G y x) (h : Rainbow.Joint.Slot X G s r) : Rainbow.Joint.Local X G
+Rainbow.Joint.joint.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop} {k : ℕ}
+  (sym : ∀ (x y : W), G x y → G y x) (hk : 1 ≤ k) (bad : ¬Rainbow.Graph.Universal X G k (8 * k)) :
+  Rainbow.Joint.JointTest X G
+Rainbow.Joint.five_necessary.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop}
+  (sym : ∀ (x y : W), G x y → G y x) (h : Rainbow.Joint.JointTest X G) : Rainbow.Tiers.Split 5 X G
+Rainbow.Joint.upper.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop} {k : ℕ}
+  (sym : ∀ (x y : W), G x y → G y x) (bad : ¬Rainbow.Joint.JointTest X G) (hk : 1 ≤ k) :
+  Rainbow.Graph.Universal X G k (8 * k)
+Rainbow.Joint.linear.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop}
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (bad : ¬Rainbow.Joint.JointTest X G) :
+  Rainbow.Joint.Linear8 X G
+Rainbow.Joint.linear_of_nonlocal.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop}
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (bad : ¬Rainbow.Joint.Local X G) :
+  Rainbow.Joint.Linear8 X G
+Rainbow.Joint.cutoff.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G : W → W → Prop} {p : ℕ}
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (hp : 5 ≤ p) (no : ¬Rainbow.Tiers.Split p X G) :
+  Rainbow.Joint.Linear8 X G
+Rainbow.Joint.lift_layered.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W}
+  (h : Rainbow.Joint.Layered a b) :
+  ∃ (s : W ⊕ E → Bool) (r : W ⊕ E → ℕ), Rainbow.Joint.Slot Finset.univ (Rainbow.Routes.Adj a b) s r
+Rainbow.Joint.slots_iff_layered.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W} :
+  (∃ (s : W ⊕ E → Bool) (r : W ⊕ E → ℕ), Rainbow.Joint.Slot Finset.univ (Rainbow.Routes.Adj a b) s r) ↔
+    Rainbow.Joint.Layered a b
+Rainbow.Joint.ordered_subdivision.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W} :
+  Rainbow.Graph.OrderedSplit Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Joint.joint_iff_layered.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W} :
+  Rainbow.Joint.JointTest Finset.univ (Rainbow.Routes.Adj a b) ↔ Rainbow.Joint.Layered a b
+Rainbow.Joint.layered_upper.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W} {k : ℕ}
+  (bad : ¬Rainbow.Joint.Layered a b) (hk : 1 ≤ k) :
+  Rainbow.Graph.Universal Finset.univ (Rainbow.Routes.Adj a b) k (8 * k)
+Rainbow.Graph.copy_of_degrees.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} [Fintype V] [Nonempty V]
+  [DecidableEq V] [DecidableEq C] (X : Finset W) (G : W → W → Prop) (loop : ∀ (x : W), ¬G x x) (c : V → V → C)
+  (sc : ∀ (x y : V), c x y = c y x) (b : ℕ) (localBound : ∀ (x : V) (i : C), (Rainbow.nbr c Finset.univ {i} x).card ≤ b)
+  (big : X.card ^ 4 * (b + 1) < Fintype.card V) : Rainbow.Graph.Copy c X G
+Rainbow.Graph.linear_lower.{u_1} {W : Type u_1} (X : Finset W) (G : W → W → Prop) (loop : ∀ (x : W), ¬G x x) :
+  ∃ (D : ℕ), 0 < D ∧ ∀ᶠ (k : ℕ) in Filter.atTop, ∀ (N : ℕ), Rainbow.Graph.Universal X G k N → k ≤ D * N
+Rainbow.Joint.reserve {b k : ℕ} (hk : 1 ≤ k) (hb : 4 * k ≤ b) (w : Rainbow.Cuts.Money k)
+  (hw : ∑ i : Fin k, w i = Rainbow.Cuts.edges (b + 4 * k)) :
+  ∃ (p : Fin b → Fin k) (q : Fin (4 * k) → Fin k) (m : Rainbow.Cuts.Money k),
+    (∀ (x : Fin b), p x.rev = p x) ∧
+      ∑ i : Fin k, m i = 2 * k * b ∧
+        ∀ (i : Fin k),
+          w i =
+            Rainbow.Book.bill Finset.univ (Rainbow.Book.price fun (y : Fin (4 * k)) => y) q i +
+              ((Rainbow.Book.bill Finset.univ (Rainbow.Book.price fun (x : Fin b) => x) p i +
+                  ∑ x : Fin b, if p x = i then 2 * k else 0) +
+                m i)
+Rainbow.Joint.tally {n k : ℕ} (c : Fin n → Fin n → Fin k) (sym : ∀ (x y : Fin n), c x y = c y x) :
+  ∃ (w : Fin k → ℕ), ∑ i : Fin k, w i = n.choose 2 ∧ Rainbow.Tiers.Exact w c
+Rainbow.Joint.realize_slot.{u_1} {W : Type u_1} [Fintype W] {X : Finset W} {G : W → W → Prop}
+  (sym : ∀ (x y : W), G x y → G y x) {s : W → Bool} {r : W → ℕ} (slots : Rainbow.Joint.Slot X G s r) :
+  ∃ (k : ℕ), 1 ≤ k ∧ ∀ n ≥ Fintype.card W, Rainbow.Joint.InModel X G k n
+Rainbow.Joint.model_iff.{u_1} {W : Type u_1} [Fintype W] {X : Finset W} {G : W → W → Prop}
+  (sym : ∀ (x y : W), G x y → G y x) :
+  (∃ (s : W → Bool) (r : W → ℕ), Rainbow.Joint.Slot X G s r) ↔
+    ∃ (k : ℕ), 1 ≤ k ∧ ∀ n ≥ Fintype.card W, Rainbow.Joint.InModel X G k n
+Rainbow.Routes.moment.{u_1, u_2} {V : Type u_1} {W : Type u_2} {S : Finset V} {T : Finset W} {p t : ℕ}
+  {R : V → W → Prop} (bad : Rainbow.Routes.Narrow R S T p t) :
+  ∑ x ∈ S, (Rainbow.Book.count T (R x) - p) ^ p ≤ T.card ^ p * t
+Rainbow.Routes.routed_copy.{u_1, u_2, u_3, u_4, u_5} {A : Type u_1} {B : Type u_2} {E : Type u_3} {V : Type u_4}
+  {C : Type u_5} [Fintype A] [Fintype B] [Fintype E] {c : V → V → C} {Z D : V → V → Prop} {a : E → A} {b : E → B}
+  (sym : ∀ (x y : V), c x y = c y x) (pass : Rainbow.Routes.Routed c Z D a b) :
+  Rainbow.Graph.Copy c Finset.univ (Rainbow.Routes.Sub a b)
+Rainbow.Routes.from_block.{u_1, u_2, u_3, u_4, u_5} {A : Type u_1} {B : Type u_2} {E : Type u_3} {V : Type u_4}
+  {C : Type u_5} [Fintype A] [Fintype B] [Fintype E] {c : V → V → C} {d : ℕ} [Nonempty V] {S : Finset V} {p t : ℕ}
+  {Z D : V → V → Prop}
+  (grid : Rainbow.Routes.Block (fun (x y : V) => Rainbow.Routes.Available c Z d x y ∧ ¬D x y) S p t) (a : E → A)
+  (b : E → B) (left : Fintype.card A ≤ p) (right : Fintype.card B ≤ t) (size : Rainbow.Routes.cost A B E ≤ d) :
+  Rainbow.Routes.Routed c Z D a b
+Rainbow.Routes.subdivision_budget.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {E : Type u_3} [Fintype A] [Fintype B]
+  [Fintype E] (p t d : ℕ) :
+  ∀ᶠ (k : ℕ) in Filter.atTop,
+    let n := ⌊Rainbow.cubeScale k / ↑(Rainbow.Routes.divisor d)⌋₊;
+    ∃ (u : ℕ) (w : Fin k → ℕ),
+      k ≤ 8 * Rainbow.Routes.ratio d * u ∧
+        ∑ i : Fin k, w i = n.choose 2 ∧
+          (∃ (c : Fin n → Fin n → Fin k), Rainbow.Matches w c) ∧
+            ∀ (c : Fin n → Fin n → Fin k),
+              Rainbow.Matches w c →
+                ∀ (Z D : Fin n → Fin n → Prop),
+                  (∀ (x y : Fin n), Z x y ↔ Z y x) →
+                    Rainbow.Routes.volume Finset.univ Z ≤ 2 * (n ^ 2 / k + 1) →
+                      2 * Rainbow.Routes.volume Finset.univ D ≤ u ^ 2 →
+                        ∀ (a : E → A) (b : E → B),
+                          Fintype.card A ≤ p →
+                            Fintype.card B ≤ t → Rainbow.Routes.cost A B E ≤ d → Rainbow.Routes.Routed c Z D a b
+Rainbow.Routes.middle_of_obstruction.{u_1, u_2, u_3, u_6} {A : Type u_1} {B : Type u_2} {E : Type u_3} [Fintype A]
+  [Fintype B] [Fintype E] (a : E → A) (b : E → B) {I : Type u_6} {x y : I → (A ⊕ B) ⊕ E}
+  (paths : Rainbow.Routes.Packets Finset.univ (Rainbow.Routes.Sub a b) x y) (no : ¬Rainbow.Routes.Slots x y) :
+  Rainbow.Routes.Middle (Rainbow.Routes.Sub a b)
+Rainbow.Routes.middle.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {E : Type u_3} [Fintype A] [Fintype B] [Fintype E]
+  (a : E → A) (b : E → B) {U : Finset (A ⊕ B)} (pos : U.Nonempty) (I : Finset E)
+  (inside : ∀ i ∈ I, Sum.inl (a i) ∈ U ∧ Sum.inr (b i) ∈ U) (busy : 2 * U.card ≤ I.card) :
+  Rainbow.Routes.Middle (Rainbow.Routes.Sub a b)
+Rainbow.Routes.many_edges.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {E : Type u_3} [Fintype A] [Fintype B]
+  [Fintype E] (a : E → A) (b : E → B) (pos : 0 < Fintype.card A + Fintype.card B)
+  (busy : 2 * (Fintype.card A + Fintype.card B) ≤ Fintype.card E) : Rainbow.Routes.Middle (Rainbow.Routes.Sub a b)
+Rainbow.Routes.complete_order (s t : ℕ) (pos : 0 < s + t) (busy : 2 * (s + t) ≤ s * t) :
+  Rainbow.Routes.Middle (Rainbow.Routes.Complete s t)
+Rainbow.Routes.both_large (s t : ℕ) (hs : 4 ≤ s) (ht : 4 ≤ t) : Rainbow.Routes.Middle (Rainbow.Routes.Complete s t)
+Rainbow.Routes.light_at.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {q s : ℕ} {x : V} {R : V → V → Prop} (sym : ∀ (x y : V), c x y = c y x)
+  (P : Rainbow.Routes.Outside c S q R) (sub : T ⊆ S) (hx : x ∈ T) (good : ∀ y ∈ T, ¬R x y)
+  (light : ∀ x ∈ T, ∀ (i : C), (Rainbow.nbr c T {i} x).card ≤ s) : T.card ≤ 2 + (2 * q + 1) * s
+Rainbow.Routes.short_lists.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {q m a : ℕ} {x : V} {R : V → V → Prop} (P : Rainbow.Routes.Outside c S q R) (sub : T ⊆ S)
+  (hx : x ∈ S) (hT : T.card ≤ m * a) (pa : 0 < a) : (Rainbow.Routes.lists P T a x).card ≤ m * q
+Rainbow.Routes.unlisted.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} {B : Finset C} {b A q s a : ℕ} {x : V} {R : V → V → Prop} {r : V → C} (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Routes.Outside c S q R) (sub : T ⊆ S) (sw : W ⊆ S) (hx : x ∈ S)
+  (large : ∀ v ∈ W, Rainbow.Book.Star c T a v (r v)) (pa : 0 < a) (ha : A ≤ a * s) (ok : Rainbow.Book.count T (R x) ≤ a)
+  (rare : ∀ v ∈ W, x ≠ v ∧ c x v ≠ r v ∧ c x v ∉ Rainbow.Routes.lists P T a x) : W.card * (6 * a) ≤ T.card * (q * s)
+Rainbow.Routes.routing.{u_1, u_2, u_3, u_4} {W : Type u_1} {E : Type u_2} {V : Type u_3} {C : Type u_4} {a b : E → W}
+  {S : Finset W} {G : W → W → Prop} {c : V → V → C} [Fintype V] (fence : Rainbow.Routes.Fence c Finset.univ)
+  (copy : Rainbow.Graph.Copy c S G) (paths : Rainbow.Routes.Packets S G a b) : Rainbow.Routes.Slots a b
+Rainbow.Routes.capacity.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} {U : Finset W}
+  (slots : Rainbow.Routes.Slots a b) (ne : ∀ (i : E), a i ≠ b i) (pos : U.Nonempty) (I : Finset E)
+  (inside : ∀ i ∈ I, a i ∈ U ∧ b i ∈ U) : I.card < 2 * U.card
+Rainbow.Routes.obstruction.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} {S : Finset W} {G : W → W → Prop}
+  {k : ℕ} (paths : Rainbow.Routes.Packets S G a b) (fail : ¬Rainbow.Routes.Slots a b) (hk : 1 ≤ k) :
+  Rainbow.Graph.Universal S G k ⌈12288 * Rainbow.cubeScale k⌉₊
+Rainbow.Routes.overload.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} {S U : Finset W} {G : W → W → Prop}
+  {k : ℕ} (paths : Rainbow.Routes.Packets S G a b) (pos : U.Nonempty) (I : Finset E)
+  (inside : ∀ i ∈ I, a i ∈ U ∧ b i ∈ U) (busy : 2 * U.card ≤ I.card) (hk : 1 ≤ k) :
+  Rainbow.Graph.Universal S G k ⌈12288 * Rainbow.cubeScale k⌉₊
+Rainbow.Tiers.paint {k n x U p : ℕ} {a b d w : Rainbow.Cuts.Money k} (hk : 1 ≤ k) (hn : n = x + U)
+  (px : Rainbow.Plan x a) (py : Rainbow.Plan U b) (rows : Rainbow.Tiers.Rows x p U d)
+  (sum : ∀ (i : Fin k), w i = b i + (a i + d i)) :
+  ∃ (c : Fin n → Fin n → Fin k), Rainbow.Tiers.Exact w c ∧ Rainbow.Tiers.Template p c
+Rainbow.Unequal.construct {k b : ℕ} (hk : 1 ≤ k) (hb : 0 < b) (size : k ≤ b + 1) (w : Rainbow.Cuts.Money k)
+  (sum : ∑ i : Fin k, w i = Rainbow.Cuts.edges (k + b)) :
+  ∃ (p : Fin k → Fin k) (s : Fin k → Fin k) (q : Fin b → Fin k) (f : Fin k → Fin b → Fin k),
+    (∀ (x : Fin k) (y : Fin b), f x y = p x ∨ f x y = s x) ∧
+      ∀ (i : Fin k), Rainbow.mass (Rainbow.Book.paint p (fun (y : Fin b) => y) q f) Finset.univ {i} = 2 * w i
+Rainbow.Unequal.transport.{u_1, u_2, u_3} {U : Type u_1} {V : Type u_2} {C : Type u_3} [Fintype U] [Fintype V]
+  [DecidableEq U] [DecidableEq V] [DecidableEq C] (e : V ≃ U) (c : U → U → C) (i : C) :
+  Rainbow.mass (fun (x y : V) => c (e x) (e y)) Finset.univ {i} = Rainbow.mass c Finset.univ {i}
+Rainbow.Book.paint_mass.{u_1, u_2, u_3} {k : ℕ} {X : Type u_1} {Y : Type u_2} {I : Type u_3} [Fintype X] [Fintype Y]
+  [LinearOrder X] [LinearOrder Y] [LinearOrder I] [Fintype I] (p : X → Fin k) (v : Y → I) (q : I → Fin k)
+  (f : X → Y → Fin k) (j : Fin k) :
+  Rainbow.mass (Rainbow.Book.paint p v q f) Finset.univ {j} =
+    2 * Rainbow.Book.bill Finset.univ (Rainbow.Book.price fun (x : X) => x) p j +
+        2 * Rainbow.Book.bill Finset.univ (Rainbow.Book.price v) q j +
+      2 * ∑ x : X, ∑ y : Y, if f x y = j then 1 else 0
+Rainbow.Book.paired {k t h K : ℕ} (hk : 1 ≤ k) (big : 64 * k ≤ K) (htk : t * h = K)
+  (p : Rainbow.Book.Points t K → Fin k) (w : Rainbow.Cuts.Money k) (hw : ∑ j : Fin k, w j = K * K) :
+  ∃ (d : Rainbow.Book.Columns t h → Fin k) (g : Rainbow.Book.Points t K → Rainbow.Book.Columns t h → Fin k),
+    Rainbow.Book.Format Prod.fst Prod.fst p d g ∧
+      ∀ (j : Fin k),
+        ((∑ x : Rainbow.Book.Points t K, ∑ y : Rainbow.Book.Columns t h, if g x y = j then 1 else 0) +
+            ∑ x : Rainbow.Book.Points t K, if p x = j then h else 0) =
+          w j + ∑ x : Rainbow.Book.Points t K, if p x = j then 2 * K else 0
+Rainbow.Book.pay.{u_3} {k : ℕ} {I : Type u_3} [Fintype I] [LinearOrder I] {R : ℕ} (hk : 1 ≤ k) (m : I → ℕ)
+  (w : Rainbow.Cuts.Money k) (U : Finset I) (up : ∀ x ∈ U, ∀ (y : I), x < y → y ∈ U)
+  (sum : ∑ i : Fin k, w i = ∑ x ∈ U, m x + R)
+  (ok : ∀ (Z : Finset I), (∀ x ∈ Z, ∀ (y : I), x < y → y ∈ Z) → ∀ x ∈ Z, k * m x ≤ ∑ z ∈ Z, m z + R) :
+  ∃ (p : I → Fin k) (w' : Rainbow.Cuts.Money k),
+    ∑ i : Fin k, w' i = R ∧ ∀ (i : Fin k), w i = Rainbow.Book.bill U m p i + w' i
+Rainbow.Book.row_ok.{u_1} {k h K : ℕ} {X : Type u_1} [Fintype X] [LinearOrder X] (big : 64 * k ≤ K) (hh : h ≤ K)
+  (U : Finset X) (up : ∀ x ∈ U, ∀ (y : X), x < y → y ∈ U) (x : X) (hx : x ∈ U) :
+  k * Rainbow.Book.rowDue K h x ≤ ∑ y ∈ U, Rainbow.Book.rowDue K h y + K * K
+Rainbow.Book.collect.{u_1, u_2, u_3} {k t h K : ℕ} {X : Type u_1} {Y : Type u_2} {I : Type u_3} [Fintype X]
+  [LinearOrder X] [Fintype I] [LinearOrder I] (hk : 1 ≤ k) (big : 64 * k ≤ K) (hh : h ≤ K) (ht : 1 ≤ t)
+  (htk : t * h = K) (ht2 : h = t * t) (ax : Fintype.card X = t * K) (v : Y → I) [Fintype Y] [LinearOrder Y]
+  (by' : Fintype.card Y = 2 * K) (fib : ∀ (i : I), {y : Y | v y = i}.card = 2 * h) {w : Rainbow.Cuts.Money k}
+  (hw : ∑ i : Fin k, w i = Rainbow.Cuts.edges (t * K + 2 * K)) :
+  ∃ (p : X → Fin k) (q : I → Fin k) (w' : Rainbow.Cuts.Money k),
+    ∑ i : Fin k, w' i = K * K ∧
+      ∀ (j : Fin k),
+        w j =
+          Rainbow.Book.bill Finset.univ (Rainbow.Book.price v) q j +
+            (Rainbow.Book.bill Finset.univ (Rainbow.Book.rowDue K h) p j + w' j)
+Rainbow.Joint.Petals.simple {t : ℕ} :
+  (∀ (x y : Rainbow.Joint.Petals.V t), Rainbow.Joint.Petals.H x y → Rainbow.Joint.Petals.H y x) ∧
+    ∀ (x : Rainbow.Joint.Petals.V t), ¬Rainbow.Joint.Petals.H x x
+Rainbow.Joint.Petals.slots {t : ℕ} :
+  Rainbow.Joint.Slot Finset.univ Rainbow.Joint.Petals.H Rainbow.Joint.Petals.colour Rainbow.Joint.Petals.rank
+Rainbow.Joint.Petals.no_split {t : ℕ} (big : 3 ≤ t) : ¬Rainbow.Graph.Split Finset.univ Rainbow.Joint.Petals.H
+Rainbow.Joint.Petals.no_labels {t p : ℕ} (big : p < t) : ¬Rainbow.Tiers.Split p Finset.univ Rainbow.Joint.Petals.H
+Rainbow.Joint.Petals.separated {t p : ℕ} (big : 3 ≤ t) (more : p < t) :
+  (∃ (k : ℕ),
+      1 ≤ k ∧
+        ∀ n ≥ Fintype.card (Rainbow.Joint.Petals.V t), Rainbow.Joint.InModel Finset.univ Rainbow.Joint.Petals.H k n) ∧
+    ¬Rainbow.Tiers.Split p Finset.univ Rainbow.Joint.Petals.H ∧
+      ¬Rainbow.Graph.OrderedSplit Finset.univ Rainbow.Joint.Petals.H ∧
+        Rainbow.Joint.Linear8 Finset.univ Rainbow.Joint.Petals.H
+Rainbow.Routes.residual.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {b q t : ℕ} {d : V → ℕ} {R : V → V → Prop} {a : ℕ} (sym : ∀ (x y : V), c x y = c y x)
+  (P : Rainbow.Routes.Outside c S q R) (diag : ∀ (x : V), ¬R x x) (thin : Rainbow.Routes.Control R S q b t d)
+  (budget : ∑ x ∈ S, d x ≤ b ^ 2) (sub : T ⊆ S) (size : T.card ≤ 2 * Rainbow.Routes.width q * a) (big : t ≤ b)
+  (pos : 0 < b) (ab : b ≤ a) : 4 * (T \ Rainbow.Book.Bright c T a).card ≤ Rainbow.Routes.width q * a
+Rainbow.Routes.above_cap.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B : Finset C} {b A : ℕ} {v : V} (H : Rainbow.Caps c S B b A) (hv : v ∈ S) (sub : T ⊆ S) {i : C}
+  (big : b < (Rainbow.nbr c T {i} v).card) : i ∉ B
+Rainbow.Routes.profile_layers.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B : Finset C} {b A q t : ℕ} {d : V → ℕ} (H : Rainbow.Caps c S B b A) {E : V → V → Prop}
+  (P : Rainbow.Routes.Outside c S q E) (diag : ∀ (x : V), ¬E x x) (thin : Rainbow.Routes.Control E S q b t d)
+  (budget : ∑ x ∈ S, d x ≤ b ^ 2) (big : t ≤ b) (cap : S.card ≤ A) (sub : T ⊆ S) :
+  ∃ U ⊆ T,
+    U.card ≤ Rainbow.Routes.width q * b ∧
+      ∃ (D : V → Finset C) (L : ℕ),
+        L ^ 2 * b ≤ 16 * (Rainbow.Routes.width q * q) ^ 2 * T.card ∧
+          (∀ x ∈ S, (D x).card ≤ L) ∧
+            b * (T.card + b) *
+                ((∑ x ∈ S, Rainbow.Book.count (T \ U) fun (y : V) => x ≠ y ∧ c x y ∈ B ∧ c x y ∉ D x) -
+                  (t * T.card + Rainbow.Routes.credit S q d T.card)) ≤
+              T.card * Rainbow.Routes.rate q * (A * S.card)
+Rainbow.Realization.glue_sym.{u_1} {V : Type u_1} [DecidableEq V] {k : ℕ} {c d : V → V → Fin k}
+  (sc : ∀ (x y : V), c x y = c y x) (sd : ∀ (x y : V), d x y = d y x) (A : Finset V) (i : Fin k) (x y : V) :
+  Rainbow.Realization.glue A c d i x y = Rainbow.Realization.glue A c d i y x
+Rainbow.Realization.glue_mass.{u_1} {V : Type u_1} [DecidableEq V] {k : ℕ} {A B : Finset V} (dis : Disjoint A B)
+  (c d : V → V → Fin k) (i j : Fin k) :
+  Rainbow.mass (Rainbow.Realization.glue A c d i) (A ∪ B) {j} =
+    Rainbow.mass c A {j} + Rainbow.mass d B {j} + 2 * if j = i then A.card * B.card else 0
+Rainbow.Realization.glue_cycle.{u_1} {V : Type u_1} [DecidableEq V] {k : ℕ} {A B : Finset V} (c d : V → V → Fin k)
+  (i : Fin k) {l : ℕ} (cycle : Rainbow.RingIn (Rainbow.Realization.glue A c d i) (A ∪ B) ∅ l) :
+  Rainbow.RingIn c A ∅ l ∨ Rainbow.RingIn d B ∅ l
+Rainbow.Realization.on_set.{u_1} {V : Type u_1} [DecidableEq V] {k n : ℕ} (hk : 1 ≤ k) {w : Fin k → ℕ}
+  (p : Rainbow.Plan n w) (S : Finset V) (hs : S.card = n) :
+  ∃ (c : V → V → Fin k),
+    (∀ (x y : V), c x y = c y x) ∧
+      (∀ (i : Fin k), Rainbow.mass c S {i} = 2 * w i) ∧ ∀ (l : ℕ), 3 ≤ l → ¬Rainbow.RingIn c S ∅ l
+Rainbow.realize {k n : ℕ} (hk : 1 ≤ k) {w : Fin k → ℕ} (p : Rainbow.Plan n w) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    (∀ (x y : Fin n), c x y = c y x) ∧
+      (∀ (i : Fin k), Rainbow.mass c Finset.univ {i} = 2 * w i) ∧ ∀ (l : ℕ), 3 ≤ l → ¬Rainbow.RingIn c Finset.univ ∅ l
+Rainbow.Rectangle.mem_live {k : ℕ} {w : Rainbow.Cuts.Money k} {i : Fin k} : i ∈ Rainbow.Rectangle.live w ↔ 0 < w i
+Rainbow.Rectangle.total_live {k : ℕ} (w : Rainbow.Cuts.Money k) : ∑ i ∈ Rainbow.Rectangle.live w, w i = ∑ i : Fin k, w i
+Rainbow.Rectangle.debit {k : ℕ} {w : Rainbow.Cuts.Money k} {m q : ℕ} (hq : 0 < q) (hw : ∑ i : Fin k, w i = (m + 1) * q)
+  (hn : (Rainbow.Rectangle.live w).card ≤ m + 1) :
+  ∃ (i : Fin k) (j : Fin k) (d : ℕ) (v : Rainbow.Cuts.Money k),
+    d ≤ q ∧
+      ∑ a : Fin k, v a = m * q ∧
+        (Rainbow.Rectangle.live v).card ≤ m ∧
+          ∀ (a : Fin k), w a = (v a + if a = i then d else 0) + if a = j then q - d else 0
+Rainbow.Rectangle.fill.{u_1, u_2} {k : ℕ} {V : Type u_1} {W : Type u_2} [DecidableEq V] [DecidableEq W] (hk : 1 ≤ k)
+  {A : Finset V} {B : Finset W} {w : Rainbow.Cuts.Money k} (hb : 0 < B.card) (hw : ∑ i : Fin k, w i = A.card * B.card)
+  (hn : (Rainbow.Rectangle.live w).card ≤ A.card) : Rainbow.Rectangle.Rows A B w
+Rainbow.Routes.flip.{u_1, u_2} {V : Type u_1} {C : Type u_2} {c : V → V → C} {x y : V} {d : ℕ}
+  (h : Rainbow.Routes.Rich c d x y) : Rainbow.Routes.Rich c d y x
+Rainbow.Routes.distinct.{u_1, u_2} {V : Type u_1} {C : Type u_2} {c : V → V → C} {x y : V} {d : ℕ}
+  (h : Rainbow.Routes.Rich c d x y) : x ≠ y
+Rainbow.Routes.off_rich.{u_1, u_2} {V : Type u_1} {C : Type u_2} (c : V → V → C) (S : Finset V) (d : ℕ) :
+  Nonempty (Rainbow.Routes.Outside c S d (Rainbow.Routes.Rich c d))
+Rainbow.Joint.turn.{u_2} {V : Type u_2} {X : Finset V} {G : V → V → Prop} {x y : V} {m : ℕ}
+  (sym : ∀ (x y : V), G x y → G y x) (loop : ∀ (x : V), ¬G x x) (pack : Rainbow.Joint.Short X G m x y) :
+  Rainbow.Joint.Short X G m y x
+Rainbow.Joint.check_slot.{u_2} {V : Type u_2} {X : Finset V} {G : V → V → Prop} {s : V → Bool} {r : V → ℕ}
+  (sym : ∀ (x y : V), G x y → G y x) (loop : ∀ (x : V), ¬G x x) (h : Rainbow.Joint.Slot X G s r) {x y : V} {m : ℕ}
+  (pack : Rainbow.Joint.Short X G m x y) : Rainbow.Joint.Check m (s x) (s y)
+Rainbow.Joint.check_failure.{u_2} {V : Type u_2} {X : Finset V} {G : V → V → Prop} [DecidableEq V]
+  (sym : ∀ (x y : V), G x y → G y x) (loop : ∀ (x : V), ¬G x x) (bad : ¬Rainbow.Joint.Feasible X G) :
+  Rainbow.Joint.Linear8 X G
+Rainbow.Joint.forced_roles {i j k : Bool} (a : Rainbow.Joint.Check 3 i j) (b : Rainbow.Joint.Check 3 i k)
+  (c : Rainbow.Joint.Check 2 j k) : i = false ∧ j = true ∧ k = true
+Rainbow.Joint.glued.{u_2} {V : Type u_2} {X : Finset V} {G : V → V → Prop} [DecidableEq V]
+  (sym : ∀ (x y : V), G x y → G y x) (loop : ∀ (x : V), ¬G x x) {x y z u v : V} (xy : Rainbow.Joint.Short X G 3 x y)
+  (xz : Rainbow.Joint.Short X G 3 x z) (yz : Rainbow.Joint.Short X G 2 y z) (ux : Rainbow.Joint.Short X G 3 u x)
+  (uv : Rainbow.Joint.Short X G 3 u v) (xv : Rainbow.Joint.Short X G 2 x v) : Rainbow.Joint.Linear8 X G
+Rainbow.Joint.direct.{u_1, u_3} {W : Type u_1} {E : Type u_3} {a b : E → W} {x y : W} (ne : x ≠ y)
+  (m : Rainbow.Joint.Multiplicity a b 3 x y) : Rainbow.Joint.Forced a b x y
+Rainbow.Joint.chain.{u_1, u_3} {W : Type u_1} {E : Type u_3} {a b : E → W} {x y z w : W}
+  (h : Rainbow.Joint.Forced a b x y) (l : Rainbow.Joint.Forced a b y z) (r : Rainbow.Joint.Forced a b z w) :
+  Rainbow.Joint.Forced a b x w
+Rainbow.Joint.rectangle_rule_forced.{u_1, u_3} {W : Type u_1} {E : Type u_3} {a b : E → W} {x y u v : W} (xy : x ≠ y)
+  (uv : u ≠ v) (lo : Rainbow.Joint.Multiplicity a b 2 x y) (hi : Rainbow.Joint.Multiplicity a b 2 u v)
+  (l : Rainbow.Joint.Forced a b x u) (r : Rainbow.Joint.Forced a b y v) : Rainbow.Joint.Forced a b x y
+Rainbow.Joint.covered_forces.{u_1, u_3} {W : Type u_1} {E : Type u_3} {a b : E → W} (ne : ∀ (i : E), a i ≠ b i)
+  (cover : Rainbow.Joint.Covered a b) (i : E) : Rainbow.Joint.Forced a b (a i) (b i)
+Rainbow.Joint.legal_of_slots.{u_1, u_3} {W : Type u_1} {E : Type u_3} {a b : E → W} [Fintype W] [Fintype E]
+  (pass : ∃ (s : W ⊕ E → Bool) (r : W ⊕ E → ℕ), Rainbow.Joint.Slot Finset.univ (Rainbow.Routes.Adj a b) s r) :
+  ∃ (s : W → Bool), Rainbow.Joint.Legal a b s
+Rainbow.Joint.mixed.{u_1, u_3} {W : Type u_1} {E : Type u_3} {a b : E → W} [Fintype W] [Fintype E]
+  (complete : (∃ (s : W → Bool), Rainbow.Joint.Legal a b s) → Rainbow.Barrier.Bip a b) :
+  (Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b) ↔ ¬Rainbow.Barrier.Bip a b) ∧
+    (Rainbow.Joint.AboveLinear (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b) ∧
+      (Rainbow.Joint.CubeLower (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b) ∧
+        (Rainbow.Barrier.Dense a b → (Rainbow.Routes.Middle (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b))
+Rainbow.Joint.covered_dichotomy.{u_1, u_3} {W : Type u_1} {E : Type u_3} {a b : E → W} [Fintype W] [Fintype E]
+  (ne : ∀ (i : E), a i ≠ b i) (cover : Rainbow.Joint.Covered a b) :
+  (Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b) ↔ ¬Rainbow.Barrier.Bip a b) ∧
+    (Rainbow.Joint.AboveLinear (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b) ∧
+      (Rainbow.Joint.CubeLower (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b) ∧
+        (Rainbow.Barrier.Dense a b → (Rainbow.Routes.Middle (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b))
+Rainbow.Unequal.assign.{u_1} {k b : ℕ} {I : Type u_1} [DecidableEq I] {U : Finset I} {w : Rainbow.Cuts.Money k}
+  (hk : 1 ≤ k) (hb : 0 < b) (a : I → ℕ) (h : ∀ x ∈ U, a x ≤ b) (sum : ∑ i : Fin k, w i = ∑ x ∈ U, (a x + b))
+  (few : (Rainbow.Rectangle.live w).card ≤ U.card) :
+  ∃ (p : I → Fin k) (s : I → Fin k) (d : I → ℕ),
+    (∀ x ∈ U, d x ≤ b) ∧
+      ∀ (i : Fin k), w i = ∑ x ∈ U, ((if i = s x then d x else 0) + if i = p x then a x + b - d x else 0)
+Rainbow.Unequal.rows.{u_1} {k b : ℕ} {I : Type u_1} [DecidableEq I] {U : Finset I} {w : Rainbow.Cuts.Money k}
+  (hk : 1 ≤ k) (hb : 0 < b) (a : I → ℕ) (h : ∀ x ∈ U, a x ≤ b) (sum : ∑ i : Fin k, w i = ∑ x ∈ U, (a x + b))
+  (few : (Rainbow.Rectangle.live w).card ≤ U.card) :
+  ∃ (p : I → Fin k) (s : I → Fin k) (f : I → Fin b → Fin k),
+    (∀ (x : I) (y : Fin b), f x y = p x ∨ f x y = s x) ∧
+      ∀ (i : Fin k), w i = (∑ x ∈ U, if p x = i then a x else 0) + ∑ x ∈ U, ∑ y : Fin b, if f x y = i then 1 else 0
+Rainbow.Graph.edge_insert.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableRel G] [DecidableEq W]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) {x : W} (fresh : x ∉ X) :
+  Rainbow.Graph.twiceEdges G (insert x X) = Rainbow.Graph.twiceEdges G X + 2 * (Finset.filter (G x) X).card
+Rainbow.Cone.saturation.{u_1} {W : Type u_1} [DecidableEq W] {X : Finset W} {G M : W → W → Prop} {r : W → ℕ}
+  [DecidableRel G] (p : Rainbow.Cone.Pattern X G r M) (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x)
+  (S : Finset W) (sub : S ⊆ X) (n : 2 ≤ S.card) :
+  Rainbow.Graph.twiceEdges G S + 6 ≤ 4 * S.card ∧
+    (4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6 → ∃ (u : W), Rainbow.Cone.Centre S G u)
+Rainbow.Joint.Sharp.slots :
+  Rainbow.Joint.Slot Finset.univ Rainbow.Joint.Sharp.G Rainbow.Joint.Sharp.side Rainbow.Joint.Sharp.rank
+Rainbow.Joint.Sharp.binary :
+  Rainbow.Barrier.BinaryRows Rainbow.Joint.Sharp.G Rainbow.Joint.Sharp.rows Rainbow.Joint.Sharp.roots
+Rainbow.Joint.Sharp.needs_five (f : Rainbow.Joint.Sharp.V → ℕ)
+  (h :
+    ∀ x ∈ Rainbow.Joint.Sharp.roots,
+      ∀ y ∈ Rainbow.Joint.Sharp.roots,
+        Rainbow.Barrier.Conflict Rainbow.Joint.Sharp.G Rainbow.Joint.Sharp.rows x y → f x ≠ f y) :
+  5 ≤ (Finset.image f Rainbow.Joint.Sharp.roots).card
+Rainbow.Joint.Sharp.core_slots :
+  Rainbow.Joint.Slot Finset.univ Rainbow.Joint.Sharp.core Rainbow.Joint.Sharp.hue Rainbow.Joint.Sharp.time
+Rainbow.Joint.Sharp.pin_slots :
+  Rainbow.Joint.Slot Finset.univ Rainbow.Joint.Sharp.H Rainbow.Joint.Sharp.colours Rainbow.Joint.Sharp.times
+Rainbow.Joint.Sharp.simple :
+  (∀ (x y : Rainbow.Joint.Sharp.P), Rainbow.Joint.Sharp.H x y → Rainbow.Joint.Sharp.H y x) ∧
+    ∀ (x : Rainbow.Joint.Sharp.P), ¬Rainbow.Joint.Sharp.H x x
+Rainbow.Joint.Sharp.no_four : ¬Rainbow.Tiers.Split 4 Finset.univ Rainbow.Joint.Sharp.H
+Rainbow.Joint.Sharp.ordered : Rainbow.Graph.OrderedSplit Finset.univ Rainbow.Joint.Sharp.H
+Rainbow.Joint.Sharp.sharp :
+  Rainbow.Joint.JointTest Finset.univ Rainbow.Joint.Sharp.H ∧
+    Rainbow.Tiers.Split 5 Finset.univ Rainbow.Joint.Sharp.H ∧ ¬Rainbow.Tiers.Split 4 Finset.univ Rainbow.Joint.Sharp.H
+Rainbow.Joint.Sharp.sizes : Fintype.card Rainbow.Joint.Sharp.V = 15 ∧ Fintype.card Rainbow.Joint.Sharp.P = 109
+Rainbow.Joint.Sharp.degeneracy [DecidableRel Rainbow.Joint.Sharp.H] :
+  Rainbow.Graph.DegeneracyTwo Rainbow.Joint.Sharp.H Finset.univ
+Rainbow.Book.paint_sym.{u_1, u_2, u_3, u_4} {C : Type u_1} {X : Type u_2} {Y : Type u_3} {I : Type u_4} [LinearOrder X]
+  [LinearOrder I] (p : X → C) (v' : Y → I) (q' : I → C) (f : X → Y → C) (x y : X ⊕ Y) :
+  Rainbow.Book.paint p v' q' f x y = Rainbow.Book.paint p v' q' f y x
+Rainbow.Book.count_same.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  (sym : ∀ (x y : V), c x y = c y x) (T : Finset V) (x : V) :
+  (∑ y ∈ T, Rainbow.Book.count T fun (z : V) => y ≠ z ∧ c x z = c y z) = ∑ z ∈ T, (Rainbow.nbr c T {c x z} z).card
+Rainbow.Book.row_palette.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {T : Finset V} {b : ℕ} {x : V} {F : Finset C} (cap : ∀ i ∈ F, (Rainbow.nbr c T {i} x).card ≤ b) :
+  (Rainbow.nbr c T F x).card ≤ F.card * b
+Rainbow.Book.few_light.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {q s : ℕ} (sym : ∀ (x y : V), c x y = c y x) (P : Rainbow.Book.Cover c S q) (sub : T ⊆ S)
+  (light : ∀ x ∈ T, ∀ (i : C), (Rainbow.nbr c T {i} x).card ≤ s) : T.card ≤ 2 + (2 * q + 1) * s
+Rainbow.Book.small_row.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q : ℕ} {x : V} [Fintype C] (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Book.Cover c S q) (hx : x ∈ S) : (Rainbow.nbr c S B x).card ≤ (5 * q + 4) * b
+Rainbow.Book.mem_sel.{u_3} {I : Type u_3} {U : Finset I} {f : I → Prop} {x : I} : x ∈ Rainbow.Book.sel U f ↔ x ∈ U ∧ f x
+Rainbow.Book.all_count.{u_3} {I : Type u_3} (U : Finset I) {f : I → Prop} (h : ∀ i ∈ U, f i) :
+  Rainbow.Book.count U f = U.card
+Rainbow.Book.smaller.{u_3} {I : Type u_3} {U : Finset I} {f g : I → Prop} (h : ∀ i ∈ U, f i → g i) :
+  Rainbow.Book.count U f ≤ Rainbow.Book.count U g
+Rainbow.Book.split_count.{u_3} {I : Type u_3} {U : Finset I} (f g : I → Prop) (h : ∀ i ∈ U, f i ∨ g i) :
+  U.card ≤ Rainbow.Book.count U f + Rainbow.Book.count U g
+Rainbow.Book.swap_count.{u_3, u_4} {I : Type u_3} {J : Type u_4} (U : Finset I) (Z : Finset J) (f : I → J → Prop) :
+  ∑ i ∈ U, Rainbow.Book.count Z (f i) = ∑ j ∈ Z, Rainbow.Book.count U fun (i : I) => f i j
+Rainbow.Book.times.{u_3} {I : Type u_3} (U : Finset I) (d : ℕ) {f : I → ℕ} (h : ∀ i ∈ U, f i ≤ d) :
+  ∑ i ∈ U, f i ≤ U.card * d
+Rainbow.Book.below.{u_3} {I : Type u_3} (U : Finset I) (d : ℕ) {f : I → ℕ} (h : ∀ i ∈ U, d ≤ f i) :
+  U.card * d ≤ ∑ i ∈ U, f i
+Rainbow.Book.by_label.{u_3, u_4} {I : Type u_3} {J : Type u_4} [DecidableEq J] (U : Finset I) (F : Finset J)
+  (p : I → Prop) (r : I → J) (d : ℕ) (hit : ∀ i ∈ U, p i → r i ∈ F)
+  (cap : ∀ j ∈ F, (Rainbow.Book.count U fun (i : I) => p i ∧ r i = j) ≤ d) : Rainbow.Book.count U p ≤ F.card * d
+Rainbow.Book.freq_sum.{u_2, u_3} {C : Type u_2} [DecidableEq C] {q : ℕ} {I : Type u_3} (U : Finset I) (D : I → Finset C)
+  (F : Finset C) (cap : ∀ i ∈ U, (D i).card ≤ q) : (∑ j ∈ F, Rainbow.Book.count U fun (i : I) => j ∈ D i) ≤ U.card * q
+Rainbow.Book.mem_pop.{u_2, u_3} {C : Type u_2} [DecidableEq C] {I : Type u_3} {U : Finset I} {D : I → Finset C} {a : ℕ}
+  {j : C} : j ∈ Rainbow.Book.popular U D a ↔ a < Rainbow.Book.count U fun (i : I) => j ∈ D i
+Rainbow.Book.pop_bound.{u_2, u_3} {C : Type u_2} [DecidableEq C] {q : ℕ} {I : Type u_3} (U : Finset I)
+  (D : I → Finset C) (a : ℕ) (cap : ∀ i ∈ U, (D i).card ≤ q) : (Rainbow.Book.popular U D a).card * (a + 1) ≤ U.card * q
+Rainbow.Book.total_rows.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} (sub : T ⊆ S) (sub' : W ⊆ S) (F : Finset C) :
+  ∑ v ∈ W, (Rainbow.nbr c T F v).card ≤ Rainbow.mass c S F
+Rainbow.Book.both.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {B : Finset C} {A q s : ℕ} (sub : T ⊆ S) (D : V → Finset C)
+  (small : ∀ i ∈ B, Rainbow.mass c S {i} ≤ 2 * A) (short : ∀ x ∈ T, (D x).card ≤ q) (hs : A ≤ s * s) :
+  (∑ x ∈ T, Rainbow.Book.count T fun (y : V) => x ≠ y ∧ c x y ∈ B ∧ c x y ∈ D x ∧ c x y ∈ D y) ≤ 3 * T.card * q * s
+Rainbow.Tiers.append {k N p U s t : ℕ} (ok : Rainbow.Cuts.Absorbs (Rainbow.Tiers.Rows N p U) s (N * U)) (ht : 0 < t)
+  (room : k * t ≤ s + N * U) : Rainbow.Cuts.Absorbs (Rainbow.Tiers.Rows N (p + 1) (U + t)) s (N * (U + t))
+Rainbow.Tiers.stack {r : ℕ} (hr : 64 ≤ r) (k p j : ℕ) :
+  ∃ (U : ℕ),
+    Rainbow.Cuts.Absorbs (Rainbow.Tiers.Rows (Rainbow.Cuts.top k r) p U) (k * (k / r ^ (j + p) + 1))
+        (Rainbow.Cuts.top k r * U) ∧
+      k * (k / r ^ j + 1) ≤ k * (k / r ^ (j + p) + 1) + Rainbow.Cuts.top k r * U ∧
+        U + 2 * (k / r ^ (j + p)) ≤ 2 * (k / r ^ j) + p
+Rainbow.Tiers.universal_plan {k r u D : ℕ} {Q : Rainbow.Cuts.Pool k} (hr : 64 ≤ r) (hk : r * r ≤ k)
+  (hl : 128 * ↑u ≤ ↑r * ↑r * Real.log ↑r) (hu : Rainbow.Cuts.Absorbs Q (k * u) D) (hw : k * k ≤ k * u + D)
+  (hn : D ≤ k * r * (k * r)) :
+  Rainbow.Cuts.ready (Rainbow.Cuts.add (Rainbow.Cuts.top k r) Q) (Rainbow.Cuts.edges (Rainbow.Cuts.top k r) + D)
+Rainbow.Joint.staircase {b k : ℕ} (hk : 1 ≤ k) (hb : 0 < b) (p : Fin b → Fin k) (hp : ∀ (x : Fin b), p x.rev = p x)
+  (w : Rainbow.Cuts.Money k) (hw : ∑ i : Fin k, w i = 2 * k * b) :
+  ∃ (u : Fin (4 * k) → ℕ) (d : Fin (4 * k) → Fin k),
+    Monotone u ∧
+      ∀ (j : Fin k),
+        (∑ x : Fin b, ∑ y : Fin (4 * k), if (if ↑x < u y then p x else d y) = j then 1 else 0) =
+          w j + ∑ x : Fin b, if p x = j then 2 * k else 0
+Rainbow.Routes.subdivided_paths.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (ne : ∀ (i : E), a i ≠ b i) : Rainbow.Routes.Packets Finset.univ (Rainbow.Routes.Adj a b) (Sum.inl ∘ a) (Sum.inl ∘ b)
+Rainbow.Routes.realize_copy.{u_1, u_2, u_5, u_6} {W : Type u_1} {E : Type u_2} {V : Type u_5} {C : Type u_6}
+  {c : V → V → C} {a b : E → W} [Fintype W] [Fintype E] {f : W → V} {g : E → V} (sym : ∀ (x y : V), c x y = c y x)
+  (inj : Function.Injective f) (pass : Rainbow.Routes.Placed c a b f g Finset.univ) :
+  Rainbow.Graph.Copy c Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Routes.place_available.{u_1, u_2, u_5, u_6} {W : Type u_1} {E : Type u_2} {V : Type u_5} {C : Type u_6}
+  {c : V → V → C} {a b : E → W} {d : ℕ} [Fintype W] [Fintype E] [Nonempty V] {f : W → V} {Z : V → V → Prop}
+  (rich : ∀ (i : E), Rainbow.Routes.Available c Z d (f (a i)) (f (b i)))
+  (room : Fintype.card W + 3 * Fintype.card E ≤ d) (I : Finset E) :
+  ∃ (g : E → V), Rainbow.Routes.Placed c a b f g I ∧ ∀ i ∈ I, ∀ (x : W), Rainbow.Routes.End a b i x → ¬Z (f x) (g i)
+Rainbow.Joint.synchronize {k n : ℕ} (hk : 1 ≤ k) (hn : 8 * k ≤ n) (w : Rainbow.Cuts.Money k)
+  (hw : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Tiers.Exact w c ∧
+      ∃ (s : Fin n → Bool) (r : Fin n → ℕ) (p : Fin n → Fin k) (q : Fin n → Fin k), Rainbow.Joint.Sync c s r p q
+Rainbow.Joint.pull_slot.{u_1, u_2, u_3} {V : Type u_1} {C : Type u_2} {W : Type u_3} {c : V → V → C} {s : V → Bool}
+  {r : V → ℕ} {p q : V → C} {X : Finset W} {G : W → W → Prop} (h : Rainbow.Joint.Sync c s r p q)
+  (cp : Rainbow.Tiers.Copy c X G) : ∃ (t : W → Bool) (l : W → ℕ), Rainbow.Joint.Slot X G t l
+Rainbow.Joint.Three.distinct (e : Rainbow.Joint.Three.E) : Rainbow.Joint.Three.a e ≠ Rainbow.Joint.Three.b e
+Rainbow.Joint.Three.thick (e : Rainbow.Joint.Three.E) :
+  Rainbow.Joint.Triple Rainbow.Joint.Three.a Rainbow.Joint.Three.b e
+Rainbow.Joint.Three.odd : ¬Rainbow.Barrier.Bip Rainbow.Joint.Three.a Rainbow.Joint.Three.b
+Rainbow.Joint.Three.axis :
+  Rainbow.Barrier.Axis Rainbow.Joint.Three.c Rainbow.Joint.Three.side Rainbow.Joint.Three.p Rainbow.Joint.Three.q
+    Rainbow.Joint.Three.rank
+Rainbow.Joint.Three.old_copy : Rainbow.Graph.Copy Rainbow.Joint.Three.c Finset.univ Rainbow.Joint.Three.G
+Rainbow.Joint.Three.separation :
+  Rainbow.Barrier.Compatible Finset.univ Rainbow.Joint.Three.G ∧
+    ¬Rainbow.Joint.Local Finset.univ Rainbow.Joint.Three.G ∧ Rainbow.Joint.Linear8 Finset.univ Rainbow.Joint.Three.G
+Rainbow.Joint.degree_two.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W}
+  (ne : ∀ (i : E), a i ≠ b i) {i : E} (ht : Rainbow.Joint.Multiplicity a b 2 (a i) (b i))
+  [DecidableRel (Rainbow.Routes.Adj a b)] : Rainbow.Graph.DegeneracyTwo (Rainbow.Routes.Adj a b) Finset.univ
+Rainbow.Joint.four_cycle.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W}
+  (ne : ∀ (i : E), a i ≠ b i) {i : E} (two : Rainbow.Joint.Multiplicity a b 2 (a i) (b i)) :
+  Rainbow.Tiers.HasCycle (Rainbow.Routes.Adj a b) Finset.univ
+Rainbow.Joint.cyclic_upper.{u_3} {V : Type u_3} [Fintype V] {G : V → V → Prop}
+  (cyc : Rainbow.Tiers.HasCycle G Finset.univ) :
+  ∃ (M : ℕ),
+    0 < M ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (N : ℕ), IsLeast {m : ℕ | Rainbow.Graph.Universal Finset.univ G k m} N ∧ ↑N ≤ ↑M * Rainbow.Tiers.scale 0 k
+Rainbow.Joint.least_orders.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W} [Nonempty E]
+  (ne : ∀ (i : E), a i ≠ b i) (cover : Rainbow.Joint.Covered a b) :
+  (Rainbow.Joint.ThetaLinear (Rainbow.Routes.Adj a b) ↔ ¬Rainbow.Barrier.Bip a b) ∧
+    (Rainbow.Joint.Superlinear (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b) ∧
+      (Rainbow.Barrier.Dense a b → (Rainbow.Routes.Middle (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b))
+Rainbow.Joint.triple_orders.{u_1, u_2} {W : Type u_1} {E : Type u_2} [Fintype W] [Fintype E] {a b : E → W} [Nonempty E]
+  (ne : ∀ (i : E), a i ≠ b i) (thick : ∀ (i : E), Rainbow.Joint.Triple a b i) :
+  (Rainbow.Joint.ThetaLinear (Rainbow.Routes.Adj a b) ↔ ¬Rainbow.Barrier.Bip a b) ∧
+    (Rainbow.Joint.Superlinear (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b) ∧
+      (Rainbow.Barrier.Dense a b → (Rainbow.Routes.Middle (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b))
+Rainbow.Book.bright_size.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {q : ℕ} (sym : ∀ (x y : V), c x y = c y x) (P : Rainbow.Book.Cover c S q) (sub : T ⊆ S) (a : ℕ) :
+  T.card ≤ (Rainbow.Book.Bright c T a).card + (2 + (2 * q + 1) * (10 * a))
+Rainbow.Book.cap_many.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} {B : Finset C} {b A m : ℕ} (H : Rainbow.Caps c S B b A) (sub : T ⊆ S) (sub' : W ⊆ S) (i : C)
+  (h : ∀ v ∈ W, m ≤ (Rainbow.nbr c T {i} v).card) : W.card * m ≤ 2 * A
+Rainbow.Book.star_fiber.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} {B : Finset C} {b A s : ℕ} {r : V → C} {a : ℕ} (H : Rainbow.Caps c S B b A) (sub : T ⊆ S)
+  (sub' : W ⊆ S) (large : ∀ v ∈ W, Rainbow.Book.Star c T a v (r v)) (pa : 0 < a) (ha : A ≤ a * s) (i : C) :
+  (Rainbow.Book.count W fun (v : V) => r v = i) ≤ s
+Rainbow.Book.short_lists.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T : Finset V} {q m : ℕ} {x : V} {a : ℕ} (P : Rainbow.Book.Cover c S q) (sub : T ⊆ S) (hx : x ∈ S)
+  (hT : T.card ≤ m * a) (pa : 0 < a) : (Rainbow.Book.lists P T a x).card ≤ m * q
+Rainbow.Book.unlisted.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S T W : Finset V} {B : Finset C} {b A q s : ℕ} {x : V} {r : V → C} {a : ℕ} (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Book.Cover c S q) (sub : T ⊆ S) (sw : W ⊆ S) (hx : x ∈ S)
+  (large : ∀ v ∈ W, Rainbow.Book.Star c T a v (r v)) (pa : 0 < a) (ha : A ≤ a * s)
+  (rare : ∀ v ∈ W, x ≠ v ∧ c x v ≠ r v ∧ c x v ∉ Rainbow.Book.lists P T a x) : W.card * (6 * a) ≤ T.card * (q * s)
+Rainbow.Tiers.copy_split.{u_1, u_2, u_3} {W : Type u_1} {V : Type u_2} {C : Type u_3} {G : W → W → Prop} {X : Finset W}
+  {c : V → V → C} [DecidableEq W] [DecidableEq V] [Fintype V] [DecidableEq C] {p : ℕ} (h : Rainbow.Tiers.Template p c)
+  (emb : Rainbow.Tiers.Copy c X G) : Rainbow.Tiers.Split p X G
+Rainbow.Joint.reverse_parallel.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} {x y : W} {i : E}
+  (h : Rainbow.Joint.Parallel a b i x y) : Rainbow.Joint.Parallel a b i y x
+Rainbow.Joint.reverse_multiple.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} {m : ℕ} {x y : W}
+  (h : Rainbow.Joint.Multiplicity a b m x y) : Rainbow.Joint.Multiplicity a b m y x
+Rainbow.Joint.bipartite_lower.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (bi : Rainbow.Barrier.Bip a b) : Rainbow.Joint.CubeLower (Rainbow.Routes.Adj a b)
+Rainbow.Joint.beyond_linear.{u_1} {W : Type u_1} [Fintype W] {G : W → W → Prop} (h : Rainbow.Joint.CubeLower G) :
+  Rainbow.Joint.AboveLinear G
+Rainbow.Joint.exclusive.{u_1} {W : Type u_1} [Fintype W] {G : W → W → Prop} (lo : Rainbow.Joint.Linear8 Finset.univ G)
+  (hi : Rainbow.Joint.AboveLinear G) : False
+Rainbow.Joint.middle_lower.{u_1} {W : Type u_1} [Fintype W] {G : W → W → Prop} (high : Rainbow.Routes.Middle G) :
+  Rainbow.Joint.CubeLower G
+Rainbow.Joint.local_triple.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (ne : ∀ (i : E), a i ≠ b i) (h : Rainbow.Joint.Local Finset.univ (Rainbow.Routes.Adj a b)) :
+  Rainbow.Joint.TripleBip a b
+Rainbow.Joint.linear_base.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (bad : ¬Rainbow.Joint.Local Finset.univ (Rainbow.Routes.Adj a b)) :
+  Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Joint.triple_obstruction.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (ne : ∀ (i : E), a i ≠ b i) (bad : ¬Rainbow.Joint.TripleBip a b) :
+  Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b)
+Rainbow.Joint.triple_dichotomy.{u_1, u_2} {W : Type u_1} {E : Type u_2} {a b : E → W} [Fintype W] [Fintype E]
+  (ne : ∀ (i : E), a i ≠ b i) (thick : ∀ (i : E), Rainbow.Joint.Triple a b i) :
+  (Rainbow.Joint.Linear8 Finset.univ (Rainbow.Routes.Adj a b) ↔ ¬Rainbow.Barrier.Bip a b) ∧
+    (Rainbow.Joint.AboveLinear (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b) ∧
+      (Rainbow.Joint.CubeLower (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b) ∧
+        (Rainbow.Barrier.Dense a b → (Rainbow.Routes.Middle (Rainbow.Routes.Adj a b) ↔ Rainbow.Barrier.Bip a b))
+Rainbow.Unequal.debit.{u_1} {k b : ℕ} {I : Type u_1} {U : Finset I} {w : Rainbow.Cuts.Money k} {m : I → ℕ}
+  [DecidableEq I] (ne : U.Nonempty) (hb : 0 < b) (width : ∀ x ∈ U, b ≤ m x ∧ m x ≤ 2 * b)
+  (sum : ∑ i : Fin k, w i = ∑ x ∈ U, m x) (few : (Rainbow.Rectangle.live w).card ≤ U.card) :
+  ∃ x ∈ U,
+    ∃ (i : Fin k) (j : Fin k) (d : ℕ) (v : Rainbow.Cuts.Money k),
+      d ≤ b ∧
+        ∑ a : Fin k, v a = ∑ z ∈ U.erase x, m z ∧
+          (Rainbow.Rectangle.live v).card ≤ (U.erase x).card ∧
+            ∀ (a : Fin k), w a = (v a + if a = i then d else 0) + if a = j then m x - d else 0
+Rainbow.Joint.static_iff.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} {r : W → ℕ} {s : W → Bool} :
+  Rainbow.Joint.Slot X G s r ↔ Rainbow.Cone.Pattern X G r fun (x z : W) => s z = false
+Rainbow.Joint.two_forests.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} {r : W → ℕ} {s : W → Bool}
+  (h : Rainbow.Joint.Slot X G s r) (i : Bool) : Rainbow.Defect.Leaves (fun (x y : W) => G x y ∧ (s x && s y) = i) X
+Rainbow.Joint.same_set.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableEq W] [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (h : Rainbow.Joint.JointTest X G) :
+  ∃ A ⊆ X,
+    ∀ S ⊆ X,
+      2 ≤ S.card →
+        ¬Rainbow.Defect.Leaves G S →
+          Rainbow.Defect.Account G S A ∧
+            Rainbow.Graph.twiceEdges G S + 2 * (Rainbow.Defect.charged G S A).card + 4 ≤ 4 * S.card
+Rainbow.Joint.density_tests.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableEq W] [DecidableRel G]
+  (sym : ∀ (x y : W), G x y → G y x) (loop : ∀ (x : W), ¬G x x) (h : Rainbow.Joint.JointTest X G) :
+  Rainbow.Defect.NestedCuts G X ∧
+    (∀ S ⊆ X,
+        2 ≤ S.card →
+          Rainbow.Graph.twiceEdges G S + 6 ≤ 4 * S.card ∧
+            (4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 6 → ∃ (u : W), Rainbow.Cone.Centre S G u)) ∧
+      ∀ S ⊆ X,
+        Rainbow.Defect.TriangleFree G S →
+          4 ≤ S.card →
+            4 * S.card ≤ Rainbow.Graph.twiceEdges G S + 8 →
+              ∃ a ∈ S, ∃ b ∈ S, G a b ∧ Rainbow.Defect.ThinRest G S a b ∧ ∀ v ∈ S, v ≠ a → v ≠ b → G v a ∨ G v b
+Rainbow.Joint.recovers.{u_1} {W : Type u_1} {X : Finset W} {G : W → W → Prop} [DecidableEq W] [Fintype W]
+  (sym : ∀ (x y : W), G x y → G y x) (h : Rainbow.Joint.JointTest X G) : Rainbow.Barrier.Compatible X G
+Rainbow.Joint.Three.moving :
+  ∃ (r : Fin 3 ⊕ Rainbow.Joint.Three.E → ℕ) (M : Fin 3 ⊕ Rainbow.Joint.Three.E → Fin 3 ⊕ Rainbow.Joint.Three.E → Prop),
+    Rainbow.Cone.Pattern Finset.univ Rainbow.Joint.Three.G r M
+Rainbow.Joint.Three.strict :
+  Rainbow.Barrier.Compatible Finset.univ Rainbow.Joint.Three.G ∧
+    (∃ (r : Fin 3 ⊕ Rainbow.Joint.Three.E → ℕ) (M :
+        Fin 3 ⊕ Rainbow.Joint.Three.E → Fin 3 ⊕ Rainbow.Joint.Three.E → Prop),
+        Rainbow.Cone.Pattern Finset.univ Rainbow.Joint.Three.G r M) ∧
+      ¬Rainbow.Joint.JointTest Finset.univ Rainbow.Joint.Three.G
+Rainbow.Tiers.Rows.extend {k N p U : ℕ} {d : Rainbow.Cuts.Money k} (h : Rainbow.Tiers.Rows N p U d) (i : Fin k) :
+  Rainbow.Tiers.Rows (N + 1) p U fun (j : Fin k) => d j + if j = i then U else 0
+Rainbow.Tiers.extend {k N p U x : ℕ} (hn : 2 * k < N) (nx : N ≤ x)
+  (hp : Rainbow.Cuts.ready (Rainbow.Cuts.add N (Rainbow.Tiers.Rows N p U)) (Rainbow.Cuts.edges N + N * U)) :
+  Rainbow.Cuts.ready (Rainbow.Cuts.add x (Rainbow.Tiers.Rows x p U)) (Rainbow.Cuts.edges x + x * U)
+Rainbow.Tiers.finite_upper {k r p : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hp : p ≤ k)
+  (hl : 128 * ↑(k / r ^ p + 1) ≤ ↑r * ↑r * Real.log ↑r) : Rainbow.Tiers.Universal p k (10 * k * r)
+Rainbow.Tiers.upper (p : ℕ) :
+  ∃ (M : ℕ),
+    0 < M ∧ ∀ᶠ (k : ℕ) in Filter.atTop, ∃ (N : ℕ), ↑N ≤ ↑M * Rainbow.Tiers.scale p k ∧ Rainbow.Tiers.Universal p k N
+Rainbow.Tiers.simultaneous.{u_1} {k N p n : ℕ} (h : Rainbow.Tiers.Universal p k N) (hn : N ≤ n) (w : Fin k → ℕ)
+  (hw : ∑ i : Fin k, w i = n.choose 2) :
+  ∃ (c : Fin n → Fin n → Fin k),
+    Rainbow.Tiers.Exact w c ∧
+      ∀ {W : Type u_1} [inst : DecidableEq W] (X : Finset W) (G : W → W → Prop),
+        Rainbow.Tiers.Copy c X G → Rainbow.Tiers.Split p X G
+Rainbow.Cuts.refund {k : ℕ} {e : Rainbow.Cuts.Money k} {i : Fin k} {d : ℕ} (h : d ≤ e i) (j : Fin k) :
+  (Rainbow.Cuts.spend e i d j + if j = i then d else 0) = e j
+Rainbow.Cuts.spent {k : ℕ} {e : Rainbow.Cuts.Money k} {i : Fin k} {d : ℕ} (h : d ≤ e i) :
+  ∑ j : Fin k, Rainbow.Cuts.spend e i d j + d = ∑ j : Fin k, e j
+Rainbow.Cuts.afford {k : ℕ} {e : Rainbow.Cuts.Money k} {d : ℕ} (h : k * d < ∑ i : Fin k, e i) :
+  ∃ (i : Fin k), d + 1 ≤ e i
+Rainbow.Cuts.splitCut {k : ℕ} {e : Rainbow.Cuts.Money k} {P : Rainbow.Cuts.Pool k} {i : Fin k} {a b : ℕ}
+  (h : a * b ≤ e i) (p : Rainbow.Cuts.add a (Rainbow.Cuts.add b P) (Rainbow.Cuts.spend e i (a * b))) :
+  Rainbow.Cuts.add (a + b) P e
+Rainbow.Cuts.star {k : ℕ} {e : Rainbow.Cuts.Money k} {P : Rainbow.Cuts.Pool k} {i : Fin k} {a : ℕ} (h : a ≤ e i)
+  (p : Rainbow.Cuts.add a P (Rainbow.Cuts.spend e i a)) : Rainbow.Cuts.add (a + 1) P e
+Rainbow.Cuts.pull {k a b : ℕ} {P : Rainbow.Cuts.Pool k} {e : Rainbow.Cuts.Money k}
+  (p : Rainbow.Cuts.add a (Rainbow.Cuts.add b P) e) : Rainbow.Cuts.add b (Rainbow.Cuts.add a P) e
+Rainbow.Cuts.pullMany {k m a b : ℕ} {P : Rainbow.Cuts.Pool k} {e : Rainbow.Cuts.Money k}
+  (p : Rainbow.Cuts.many m a (Rainbow.Cuts.add b P) e) : Rainbow.Cuts.add b (Rainbow.Cuts.many m a P) e
+Rainbow.Cuts.base {k : ℕ} {P : Rainbow.Cuts.Pool k} {e : Rainbow.Cuts.Money k} {a : ℕ} (ha : a ≤ 1) (p : P e) :
+  Rainbow.Cuts.add a P e
+Rainbow.Cuts.emptyReady {k : ℕ} : Rainbow.Cuts.ready Rainbow.Cuts.emptyPool 0
+Rainbow.Cuts.manyZero {k : ℕ} (m : ℕ) : Rainbow.Cuts.ready (Rainbow.Cuts.many m 0 Rainbow.Cuts.emptyPool) 0
+Rainbow.Cuts.manyOne {k : ℕ} (m : ℕ) : Rainbow.Cuts.ready (Rainbow.Cuts.many m 1 Rainbow.Cuts.emptyPool) 0
+Rainbow.Cuts.stepEdges (n : ℕ) : Rainbow.Cuts.edges (n + 1) = Rainbow.Cuts.edges n + n
+Rainbow.Cuts.twice (n : ℕ) : 2 * Rainbow.Cuts.edges n + n = n * n
+Rainbow.Cuts.cross (a b : ℕ) : Rainbow.Cuts.edges (a + b) = Rainbow.Cuts.edges a + Rainbow.Cuts.edges b + a * b
+Rainbow.Cuts.least (n : ℕ) : n ≤ Rainbow.Cuts.edges n + 1
+Rainbow.Cuts.clusters (k n : ℕ) :
+  Rainbow.Cuts.ready (Rainbow.Cuts.many k n Rainbow.Cuts.emptyPool) (k * Rainbow.Cuts.edges n)
+Rainbow.Cuts.stars {k : ℕ} {P : Rainbow.Cuts.Pool k} {C n : ℕ} (hp : Rainbow.Cuts.ready P C)
+  (hc : k * k ≤ C ∨ k * n ≤ C) : Rainbow.Cuts.ready (Rainbow.Cuts.add n P) (Rainbow.Cuts.edges n + C)
+Rainbow.Cuts.grow {k r X x C : ℕ} {e : Rainbow.Cuts.Money k} {P : Rainbow.Cuts.Pool k} (hr : 64 ≤ r) (hk : r * r ≤ k)
+  (hl : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r) (hX : 4 * k * r ≤ X) (hx : 0 < x) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (hC : k * Rainbow.Cuts.edges r ≤ C) (hp : Rainbow.Cuts.ready P C) (he : ∑ i : Fin k, e i = Rainbow.Cuts.edges x + C)
+  (hg : ∀ (i : Fin k), e i < Rainbow.Cuts.top k r ∨ Rainbow.Cuts.big k r ≤ e i)
+  (hpot : ↑(Rainbow.Cuts.big k r) * (Real.log ↑X - Real.log ↑x) ≤ 16 * ↑C) : Rainbow.Cuts.add x P e
+Rainbow.Cuts.mass_le {k r : ℕ} {e : Rainbow.Cuts.Money k} : Rainbow.Cuts.mass r e ≤ ∑ i : Fin k, e i
+Rainbow.Cuts.total_le {k r : ℕ} {e : Rainbow.Cuts.Money k} :
+  ∑ i : Fin k, e i ≤ Rainbow.Cuts.mass r e + k * Rainbow.Cuts.big k r
+Rainbow.Cuts.mass_spend {k r d : ℕ} {e : Rainbow.Cuts.Money k} {i : Fin k} (hi : e i < Rainbow.Cuts.big k r) :
+  Rainbow.Cuts.mass r (Rainbow.Cuts.spend e i d) = Rainbow.Cuts.mass r e
+Rainbow.Cuts.stillLarge {k r x : ℕ} (hk : 1 ≤ k)
+  (h : 16 * (k * r) * (k * r) ≤ Rainbow.Cuts.edges x + k * Rainbow.Cuts.edges r) : 4 * k * r ≤ x
+Rainbow.Cuts.trim {k r x : ℕ} {e : Rainbow.Cuts.Money k} (hr : 64 ≤ r) (hk : r * r ≤ k)
+  (hl : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (he : ∑ i : Fin k, e i = Rainbow.Cuts.edges x + k * Rainbow.Cuts.edges r)
+  (hm : 16 * (k * r) * (k * r) ≤ Rainbow.Cuts.mass r e) :
+  Rainbow.Cuts.add x (Rainbow.Cuts.many k r Rainbow.Cuts.emptyPool) e
+Rainbow.Cuts.reserve {k r : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hl : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r) (m p : ℕ)
+  (hmp : m + p = k) :
+  Rainbow.Cuts.ready (Rainbow.Cuts.add ((7 * k + m) * r) (Rainbow.Cuts.many p r Rainbow.Cuts.emptyPool))
+    (Rainbow.Cuts.edges ((7 * k + m) * r) + p * Rainbow.Cuts.edges r)
+Rainbow.Cuts.exactOrder {k r : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hl : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r) :
+  Rainbow.Cuts.ready (Rainbow.Plan (Rainbow.Cuts.top k r)) (Rainbow.Cuts.edges (Rainbow.Cuts.top k r))
+Rainbow.Cuts.extend {k m n : ℕ} (hm : 2 * k < m) (hn : m ≤ n)
+  (hp : Rainbow.Cuts.ready (Rainbow.Plan m) (Rainbow.Cuts.edges m)) :
+  Rainbow.Cuts.ready (Rainbow.Plan n) (Rainbow.Cuts.edges n)
+Rainbow.Cuts.save {E t y : ℕ} (hy : 0 < y) (ht : 2 ≤ t) (h : E ≤ 4 * t * y) :
+  ↑E * (Real.log ↑(y + t) - Real.log ↑y) ≤ 16 * ↑(Rainbow.Cuts.edges t)
+Rainbow.Cuts.progress {k r x X C : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hlog : 128 * ↑k ≤ ↑r * ↑r * Real.log ↑r)
+  (hX : 4 * k * r ≤ X) (hx : 0 < x) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (hs : x < 16 * k ∨ Rainbow.Cuts.edges x ≤ k * Rainbow.Cuts.top k r)
+  (hpot : ↑(Rainbow.Cuts.big k r) * (Real.log ↑X - Real.log ↑x) ≤ 16 * ↑C) : k * k ≤ C
+Rainbow.Tiers.upperSizes (p : ℕ) :
+  ∃ (M : ℕ),
+    0 < M ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (r : ℕ),
+          64 ≤ r ∧
+            r * r ≤ k ∧ 128 * ↑(k / r ^ p + 1) ≤ ↑r * ↑r * Real.log ↑r ∧ ↑(10 * k * r) ≤ ↑M * Rainbow.Tiers.scale p k
+Rainbow.Cuts.splitSize {k r x e : ℕ} (hr : 64 ≤ r) (hk : r * r ≤ k) (hx : 16 * k ≤ x) (hxn : x ≤ Rainbow.Cuts.top k r)
+  (he : Rainbow.Cuts.big k r ≤ e) :
+  ∃ (t : ℕ) (y : ℕ),
+    x = y + t ∧
+      0 < y ∧
+        2 ≤ t ∧
+          t ≤ y ∧
+            t ≤ Rainbow.Cuts.edges r ∧
+              y * t ≤ e ∧
+                Rainbow.Cuts.big k r ≤ 4 * t * y ∧ (e - y * t < Rainbow.Cuts.top k r ∨ Rainbow.Cuts.big k r ≤ e - y * t)
+Rainbow.Routes.weighted_cover.{u_3} {h : ℕ} {I : Type u_3} (U : Finset I) (w : I → ℕ) (F : I → I → Prop)
+  (total : ∀ x ∈ U, ∀ y ∈ U, F x y ∨ F y x) (bound : ∀ x ∈ U, ∑ y ∈ Rainbow.Book.sel U (F x), w y ≤ h) :
+  ∑ x ∈ U, w x ≤ 2 * h
+Rainbow.Routes.weighted_tail.{u_1, u_2} {V : Type u_1} {C : Type u_2} [DecidableEq V] [DecidableEq C] {c : V → V → C}
+  {S : Finset V} {B : Finset C} {b A q h : ℕ} {R : V → V → Prop} [Fintype C] (H : Rainbow.Caps c S B b A)
+  (P : Rainbow.Routes.Outside c S q R) (U : Finset V) (sub : U ⊆ S) (w : V → ℕ)
+  (bound :
+    ∀ x ∈ U,
+      ∑
+          y ∈
+            Rainbow.Book.sel U fun (y : V) =>
+              (Rainbow.nbr c S B x \ Rainbow.Book.sel S (R y)).card ≤ Rainbow.Routes.width q * b,
+          w y ≤
+        h) :
+  ∑ y ∈ U, w y ≤ 2 * h
+'Rainbow.Cuts.merge_commute' depends on axioms: [propext, Quot.sound]
+'Rainbow.Cuts.with_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.packet_progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.grow_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.trim_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.reserve_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.exact_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.base_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.every_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.universal_fence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.allowance_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.credit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.trimmed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.any_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.axis_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.scale_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.budget_of_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.eventual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.strong_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.twice_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.total_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.price_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.star_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Defect.clearing_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Defect.clearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.mem_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.mem_nbr' depends on axioms: [propext, Quot.sound]
+'Rainbow.mass_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Caps.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.mass_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.mass_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.remove_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Defect.nested_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Defect.deficit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Defect.uniform_account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.heavy_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.heavy_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.bipartite_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.disjoint_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.local_iff_layered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.layered_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.layered_colourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.chromatic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.chromatic_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.six_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.double_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.narrow_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.control_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.force_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.profile_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.bounded_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.exact_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.cubeScale_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.scale_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.indexed_paint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.fenced_paint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.five_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.five_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.divisor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.simultaneous_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.cube_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.robust_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Graph.OrderedSplit.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Graph.ordered_of_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Graph.simultaneous_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.Regular.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.masked_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.masked_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.resilient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.paint_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Barrier.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.local_of_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.five_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.linear_of_nonlocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.lift_layered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.slots_iff_layered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.ordered_subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.joint_iff_layered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.layered_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Graph.copy_of_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Graph.linear_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.realize_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.model_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.routed_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.from_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.subdivision_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.middle_of_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.many_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.complete_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.both_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.light_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.short_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.unlisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.routing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.overload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.paint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Unequal.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Unequal.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.paint_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.row_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Petals.simple' depends on axioms: [propext]
+'Rainbow.Joint.Petals.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Petals.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Petals.no_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Petals.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.above_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.profile_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Realization.glue_sym' depends on axioms: [propext, Quot.sound]
+'Rainbow.Realization.glue_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Realization.glue_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Realization.on_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Rectangle.mem_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Rectangle.total_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Rectangle.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Rectangle.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.flip' depends on axioms: [propext, Quot.sound]
+'Rainbow.Routes.distinct' depends on axioms: [propext, Quot.sound]
+'Rainbow.Routes.off_rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.check_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.check_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.forced_roles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.glued' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.direct' depends on axioms: [propext, Quot.sound]
+'Rainbow.Joint.chain' depends on axioms: [propext, Quot.sound]
+'Rainbow.Joint.rectangle_rule_forced' depends on axioms: [propext, Quot.sound]
+'Rainbow.Joint.covered_forces' depends on axioms: [propext, Quot.sound]
+'Rainbow.Joint.legal_of_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.covered_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Unequal.assign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Unequal.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Graph.edge_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cone.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.needs_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.core_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.pin_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.simple' depends on axioms: [propext]
+'Rainbow.Joint.Sharp.no_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Sharp.degeneracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.paint_sym' depends on axioms: [propext, Quot.sound]
+'Rainbow.Book.count_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.row_palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.few_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.small_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.mem_sel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.all_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.split_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.swap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.by_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.freq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.mem_pop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.pop_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.total_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.universal_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.subdivided_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.realize_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.place_available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.synchronize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.pull_slot' depends on axioms: [propext, Quot.sound]
+'Rainbow.Joint.Three.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Three.thick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Three.odd' depends on axioms: [propext, Quot.sound]
+'Rainbow.Joint.Three.axis' depends on axioms: [propext, Quot.sound]
+'Rainbow.Joint.Three.old_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Three.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.four_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.cyclic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.least_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.triple_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.bright_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.cap_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.star_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.short_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Book.unlisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.copy_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.reverse_parallel' does not depend on any axioms
+'Rainbow.Joint.reverse_multiple' depends on axioms: [propext, Quot.sound]
+'Rainbow.Joint.bipartite_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.beyond_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.middle_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.local_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.linear_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.triple_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.triple_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Unequal.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.static_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.two_forests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.same_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.density_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Three.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Joint.Three.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.Rows.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.finite_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.refund' depends on axioms: [propext]
+'Rainbow.Cuts.spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.afford' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.splitCut' depends on axioms: [propext, Quot.sound]
+'Rainbow.Cuts.star' depends on axioms: [propext, Quot.sound]
+'Rainbow.Cuts.pull' depends on axioms: [propext, Quot.sound]
+'Rainbow.Cuts.pullMany' depends on axioms: [propext, Quot.sound]
+'Rainbow.Cuts.base' depends on axioms: [propext]
+'Rainbow.Cuts.emptyReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.manyZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.manyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.stepEdges' depends on axioms: [propext]
+'Rainbow.Cuts.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.least' depends on axioms: [propext, Quot.sound]
+'Rainbow.Cuts.clusters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.mass_spend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.stillLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.exactOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.save' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Tiers.upperSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Cuts.splitSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.weighted_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Routes.weighted_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Proof terms omitted from this excerpt. See check.txt and Audit.lean.]
+
+PASS transitive axiom audit for 1338 declarations, union [propext, Quot.sound, Classical.choice]
+$ lean -j1 -DwarningAsError=true --run Replay.lean
+Rainbow.Basic  22 declarations
+Rainbow.Counts  29 declarations
+Rainbow.Spines  36 declarations
+Rainbow.Moment  3 declarations
+Rainbow.SpineDegree  10 declarations
+Rainbow.Tips  11 declarations
+Rainbow.Outside  24 declarations
+Rainbow.Crossing  5 declarations
+Rainbow.Weighted  2 declarations
+Rainbow.Allowances  20 declarations
+Rainbow.Profile  21 declarations
+Rainbow.Estimate  7 declarations
+Rainbow.Erasure  7 declarations
+Rainbow.Rich  4 declarations
+Rainbow.Holes  10 declarations
+Rainbow.Shield  4 declarations
+Rainbow.UpperPlan  12 declarations
+Rainbow.UpperCuts  46 declarations
+Rainbow.Rectangle  25 declarations
+Rainbow.Charges  15 declarations
+Rainbow.Payments  17 declarations
+Rainbow.Paired  13 declarations
+Rainbow.Fence  4 declarations
+Rainbow.Realize  28 declarations
+Rainbow.Template  3 declarations
+Rainbow.Transfer  8 declarations
+Rainbow.Graph  4 declarations
+Rainbow.AnyBudget  7 declarations
+Rainbow.Simultaneous  1 declarations
+Rainbow.Budget  50 declarations
+Rainbow.FanBudget  30 declarations
+Rainbow.Allocation  27 declarations
+Rainbow.PackingLaw  9 declarations
+Rainbow.Subdivide  18 declarations
+Rainbow.Forcing  11 declarations
+Rainbow.Orders  17 declarations
+Rainbow.Unequal  15 declarations
+Rainbow.RowShares  8 declarations
+Rainbow.PaintRows  6 declarations
+Rainbow.Axis  10 declarations
+Rainbow.Incidence  15 declarations
+Rainbow.LinearLower  10 declarations
+Rainbow.Frame  22 declarations
+Rainbow.Extraction  14 declarations
+Rainbow.Dichotomy  15 declarations
+Rainbow.Mirror  13 declarations
+Rainbow.Staircase  13 declarations
+Rainbow.Slot  1 declarations
+Rainbow.Sync  13 declarations
+Rainbow.Five  12 declarations
+Rainbow.JointRoot  11 declarations
+Rainbow.Triple  19 declarations
+Rainbow.Double  16 declarations
+Rainbow.Lift  14 declarations
+Rainbow.Three  34 declarations
+Rainbow.Model  9 declarations
+Rainbow.ClearDefs  2 declarations
+Rainbow.Saturation  33 declarations
+Rainbow.Clearing  26 declarations
+Rainbow.Deficit  56 declarations
+Rainbow.Unification  11 declarations
+Rainbow.Sharp  138 declarations
+Rainbow.Petals  30 declarations
+Rainbow.RoutesTest  26 declarations
+Rainbow.UpperSplit  20 declarations
+Rainbow.UpperPotential  3 declarations
+Rainbow.UpperGrowth  35 declarations
+  identical theorem Rainbow.Cuts.spend.eq_1
+Rainbow.Bundle  1 declarations
+Rainbow.Absorb  27 declarations
+Rainbow.Rows  12 declarations
+Rainbow.Stack  12 declarations
+Rainbow.Gauge  18 declarations
+Rainbow.UpperSizes  2 declarations
+Rainbow.Paint  21 declarations
+Rainbow.Upper  20 declarations
+Rainbow.Threshold  16 declarations
+Rainbow  0 declarations
+1339 entries, 1 identical repeats
+PASS kernel replay, 77 modules, 1338 declarations, 1060 theorem declarations
+SHA-256 of verification inputs
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+05cece61c2a1762ba7434fb16490c7939e12febe3cb909aa06e3b0debc1cfe9e  lakefile.toml
+5cce02b67552fa00f75fe1879b79b600adde0d5867784c4d32cb5eca2e1f3230  lake-manifest.json
+3449e4afdcd037a66de316963332cbf8e484b785614c7d62c9f8d6a34f2ad37a  Replay.lean
+bd570c395a7fee36c0c6b1d8077d47a9bcdafad0327b85687535f15b2eec52c0  Audit.lean
+547534a9557734265b14832f839e7a5072e619b01e168771d187fa6621ff543f  Rainbow.lean
+9faf700d56f9e33bb0c1cfc8dc0915f9d919f44c5b5fa340d9f022433950ac39  verify.py
+b443c3ac793dd2ebfba59923620bb0eb5766729f46310a16fb29944041785f44  Rainbow/Absorb.lean
+d97d7b206c6c8af0b1385e27d466b12c6b215eeb29d728ae14343e6171fe1230  Rainbow/Allocation.lean
+2810690cf3e0be313911515221d65f945f6688c6bc125262f43f63dfe7de41e7  Rainbow/Allowances.lean
+6fe680549c5f91f3674a8355ebd0b96be76718cc67ddc4f68d4c25d4fe60376d  Rainbow/AnyBudget.lean
+07c8602a0538b593884bc2ee3c06761f885393b228622d504b4c99e4b88e13a4  Rainbow/Axis.lean
+21c46da717f466a03f19e7d3ef266960a6e44fbf08c403047e5bd735713f73d5  Rainbow/Basic.lean
+6b60df27c24ae0b91ec1f2f63de96e1051d057f45140e8b19befdb68c9efe70a  Rainbow/Budget.lean
+36482fa2a204487cfe72001e943c18764cb94b12abf04abb053b55f93d969627  Rainbow/Bundle.lean
+c91517f0c1a494e30d0931a5c034763018afc0c4d19ec580d716b22028ec0b32  Rainbow/Charges.lean
+2e336b26013a9a24aea5d796816c51e0f4f57a87725519e02518063822cbf750  Rainbow/ClearDefs.lean
+f5c4ec76a94e882ae7e2281f8a6b24dd1af092c9301d4c0bff1f196ba4ab4bac  Rainbow/Clearing.lean
+ada2bb4f9f1fa9ed01ffa8246460fddef11b8623cc43d9d2c5c038e4d2e96371  Rainbow/Counts.lean
+6b0e7ab813b99042ddcff83b268f951cbd536b4ad8d622ba5e942817d68e0a4e  Rainbow/Crossing.lean
+5a4d9f199528ac0d36e84e9b4c35e532005cb367762053da03ce49f109e7b168  Rainbow/Deficit.lean
+36e38659823ca01b177f616f97eff306d77270d2ec1bea55ea26221e98066248  Rainbow/Dichotomy.lean
+fc5a56c5f3acea060a80db39405c23ecae8e2a4ea494a131397bed0b591efcbb  Rainbow/Double.lean
+7040a4a7fede4ef679273c50cc15072b97836b51483c285da3436bd55e76240f  Rainbow/Erasure.lean
+60f7d55db85b11e58a9bc646513f77ce5f9666dcf88e02aeda6c1ca11a024255  Rainbow/Estimate.lean
+f73c01e6a5a162d17c323ee1d24fa5e05280027602bb4e66c7e9d3a7b3acc6e9  Rainbow/Extraction.lean
+b1894f1c4ab3791bd2a556efe74b49556cd34e57c82f7143f623f85ce30d3beb  Rainbow/FanBudget.lean
+8bee9483275b555bc5033460097ce8eebe241cb4541efafabf8792c92a781415  Rainbow/Fence.lean
+a6093922e4574544f1d83e0a5276d757805a4d57801d11f2a9a579514e8a226d  Rainbow/Five.lean
+cb74b737132be6fbc92f1db8c3723bc3588bd4b6f6d031df970c97d4033752df  Rainbow/Forcing.lean
+1edd500e01db7694bc4063b42ad5615971968fce0f49ce6645870c5b9c276d4a  Rainbow/Frame.lean
+6da405ff2e23123f583869862feadcbf8773f8cef1e4a03ab6382056b42fc09f  Rainbow/Gauge.lean
+2b174beffee2f64b49a2890c7fa7955fe728ef92540668c7b3cb5b1236c41066  Rainbow/Graph.lean
+71ec77b30ada9472d0b95001869c3294b58f09db42f138bf2f3d7a0540eea726  Rainbow/Holes.lean
+55d00fdfaf509bfcb8a3575279221bd82c9a6f4e8fc095a2d1b817e85009c912  Rainbow/Incidence.lean
+56fb3b06d37e32814322a13ec330b527df8ad2dbc09532a26a344b4e89708176  Rainbow/JointRoot.lean
+b10b9d9a17633dbcb4d5a3aade29d880d9cb175666998e30be3755451b9a040a  Rainbow/Lift.lean
+d77380dca693a02647e8c7264113cf41294e3ce82735865d27984f49f1df15f5  Rainbow/LinearLower.lean
+70ff456ecbb95fe8ad3ffa6f352746cbac46496829be3d44c5fcc15a4614b165  Rainbow/Mirror.lean
+4e07d95a8ceada4274f41e00fbf198d1cf09b3e1c04912f6ec474a8d008b55f3  Rainbow/Model.lean
+8535219204f3fe4993aeaac95387e50b6b161c29ca9f869510498d765a8308b5  Rainbow/Moment.lean
+b387bb16ba8ba876a12bd0c952185daba6ece41956b06f76986635e321f296d6  Rainbow/Orders.lean
+b869875a9165c98915dc9c4128624d9d5f211a2694fdec6a792343c2eb2616ad  Rainbow/Outside.lean
+ba68d92ed7482b1a96bc8211b69a6eafaad36b3f40e6b11586b681a7f3d4efc1  Rainbow/PackingLaw.lean
+bd23bdc70d91a5b85ef53ea483699218b46eb6b52c5fadd8cda041f72ed395e8  Rainbow/Paint.lean
+0b0d16b0c717f70fe724abcd5934a94575f84f0905a8a23f9d59ab57075b9482  Rainbow/PaintRows.lean
+941f3f2ede8c969e15bc6f5fbcf188080c2ba48e28166f8a64e4f22f9ffb9d6b  Rainbow/Paired.lean
+bcb8df42ea5c42b131062e6f50b585f8d24ef67bf6c8bf99933a912f9c4d91ab  Rainbow/Payments.lean
+1b3e05c77aa270473544ee52bc7fce2e35b0f7146a78444c558a1770ff5653e0  Rainbow/Petals.lean
+a5387258419e5c2f8d40f62f7d11b88d85eebb9912121942c3b0aceb99b33a98  Rainbow/Profile.lean
+a74536128aedb71b6aee5b33e401b8a3e67d9dd57359a7b8554a23b02568c17a  Rainbow/Realize.lean
+08066f0853a906d865cb69e2b271efb6b2cf4be36b6a8d12b463ff3ba6bcd15b  Rainbow/Rectangle.lean
+dac582e52f3f71ea05d8f06c13a9f3060b9a2d7e95a0f4285161b081cca1c86e  Rainbow/Rich.lean
+7b3f59fe3aea5009a51ab77ee587f854b0bd9d4219591fc07657a35e026e57fb  Rainbow/RoutesTest.lean
+6c0bfc181154c9f957f871ffe2d5357ebed484bd4754c05d972f496e7b866ec2  Rainbow/Rows.lean
+778446446b4da7d678a5b5550a9915c03e9ba17d7a6a59c8be83dad2bc6d3ec3  Rainbow/RowShares.lean
+017b4ed78fe3a8c6c741c609afa3da9305796dc6c21744b4cd6140573904f33a  Rainbow/Saturation.lean
+40301419b2363199e42ef771e448940df4684dc2a2460c6f4b3cf7569b8045ac  Rainbow/Sharp.lean
+4bdecdb589629f6c13bcdcd9b614735c6d345bef06c95a27bd44c059efe3ddcf  Rainbow/Shield.lean
+6341976c9d11c30389867b4cbe100ee0d3ae6d03d7599be20f25f623e4937522  Rainbow/Simultaneous.lean
+b02936ac792c8f0b02b9affcd34213c28e5dd73b4408248e76715ad1331f572e  Rainbow/Slot.lean
+858f7fff8ddd5eb373d3984f7f63af22eac8a6780226a8f5e610450b27fa0225  Rainbow/SpineDegree.lean
+63bae055dd5d7cf2f9dfd2885267f3e3a03b36e3f18f744db66b90f0b406974b  Rainbow/Spines.lean
+a337614448e296448f7058680ee5e579623e10b920d7b5faa9167f15007e8b31  Rainbow/Stack.lean
+e04a18f308c8400c4ef8118f39eb01c96c02af987a4414b001c02a60929c38c4  Rainbow/Staircase.lean
+f75ce6132ec2dddf9f98d576822350e0178492162aa177a38130aefb36a6f055  Rainbow/Subdivide.lean
+9ab3538781784bc58aa2f3d42000a382c8092c88c330cc10d09dd6657bca421c  Rainbow/Sync.lean
+b1d934aa3ec69d32eaff85fed0585fc668332bfccb21a4382ba282a42ca91207  Rainbow/Template.lean
+f7a4d865322d4acf452c25bef2f46f131a221e386a37efded43853f1c6cee0c0  Rainbow/Three.lean
+bfc5ecdaf6cfad5abe009a7b9b3831044ee916358a7235ece0dd4733803f3301  Rainbow/Threshold.lean
+202a8cf387c43453695cf1ac19258a38c34cb3bedd608b8afd3e53b2df52e8f2  Rainbow/Tips.lean
+01382813f76d2a77f196aa81c31d1ae0ec61e6b1256a396cbb6d9e21a3432b05  Rainbow/Transfer.lean
+7d3b3fcee0bfe94332f4215dd3f00020acf91c1a2227d057c0b4aa2e18b5cc01  Rainbow/Triple.lean
+2f59e0e83b76352866256de4fa470e72a09f9d448d25781869792c18fdab4587  Rainbow/Unequal.lean
+8c0427073472b1ba725f4e9fe584b5567dc8b5607349a38b9b1ad6c9cb64b792  Rainbow/Unification.lean
+c860504f4feb981714e9d72bbc9a567004b9042cd38689847dc800837e046c85  Rainbow/Upper.lean
+c20415250b104a47ecd7133314e5a23217b5ef388199c616217c9812baec8464  Rainbow/UpperCuts.lean
+6f50200df9c45ab837c80531ac91db2a324e00a5a1c02fd50d1d764fc50aae92  Rainbow/UpperGrowth.lean
+6c9a632ec69f5207558147103587b9cdc8b43eef51c9defa92cdfe1118798e36  Rainbow/UpperPlan.lean
+d1cf461dac0a90dae978bf75a4021cee45bd0d0ec729248e4e55daac160711c4  Rainbow/UpperPotential.lean
+bcde37081de19773920525c4c233101e980928543b007842282b137160374f27  Rainbow/UpperSizes.lean
+42f709f0f384dfb2e95985402bd3596e5616f6892acd2da7b3d3603e7783357b  Rainbow/UpperSplit.lean
+fdf78c0422c3599f8f7e61dae5c0f1f9452f14d5d8cc54cc8a2cb379347de993  Rainbow/Weighted.lean
+PASS all checks
