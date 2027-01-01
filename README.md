@@ -1,8 +1,10 @@
-# Prescribed colours in a common order
+# Joint realizations of colour quotas and linear thresholds for one-subdivisions
 
 [中文成果说明](README.zh-CN.md) · [Paper and proofs](PAPER.md) · [Lean proof map](CLAIMS.md) · [Literature review](PRIORITY.md) · [Verification summary](verification/summary.txt) · [Full log](verification/check.txt)
 
-**Five labels suffice, and five are necessary for the two structural tests together.** For a family of one-subdivisions, including all positive multiplicities at least three, a bipartiteness check decides whether the actual threshold is linear.
+Two colourings of the same complete graph with the same prescribed colour counts impose complementary constraints on any target forced by those counts. Together the constraints give a **five-label test**. Four labels do not suffice for this structural implication.
+
+For one-subdivisions of loopless multigraphs with an edge and multiplicity at least three on each adjacent pair, the threshold grows linearly exactly when the base is nonbipartite. The theorem below also allows certain pairs of multiplicity two.
 
 [Wu and Yan, Definition 1.3 and Question 1.5](https://arxiv.org/pdf/2309.05606v1#page=2) prescribe the exact number of edges in each labelled colour class of a complete graph. For fixed $H$, $g(H,k)$ is the least start after which at every order every legal vector admits some realization avoiding rainbow $H$. Zero entries and additional host edges are allowed. An absent start has value infinity.
 
